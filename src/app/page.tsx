@@ -1,5 +1,6 @@
 'use client';
 import { PlaceHolderImages } from '@/lib/placeholder-images';
+import Image from 'next/image';
 import {
   Popover,
   PopoverContent,
@@ -28,65 +29,64 @@ export default function Home() {
           </h1>
         </header>
 
-        {/* 1. Diagram Wrapper */}
         <div
           className="diagram-wrapper relative mx-auto w-full"
           style={{
             minWidth: '1021px',
             maxWidth: '1600px',
-            aspectRatio: '3 / 2',
-            // 2. CSS Background Image
-            backgroundImage: `url(${architectureImage.imageUrl})`,
-            backgroundSize: 'contain',
-            backgroundRepeat: 'no-repeat',
-            backgroundPosition: 'center',
           }}
         >
-          {/* 3. Diagram Overlay */}
-          <div className="diagram-overlay absolute inset-0">
-            {/* 4. Interactive Elements moved inside overlay */}
-            {/* Bronze Data Popover */}
-            <Popover>
-              <PopoverTrigger asChild>
-                {/* 5. Hotspot positioned with percentages */}
-                <div
-                  className="absolute cursor-pointer border-2 border-transparent transition-colors hover:border-accent"
-                  style={{
-                    top: '32%',
-                    left: '63%',
-                    width: '14%',
-                    height: '16%',
-                  }}
-                >
-                  {/* 6. Badge positioned relative to hotspot */}
+          <div className="relative w-full" style={{ aspectRatio: '3 / 2' }}>
+            <Image
+              src={architectureImage.imageUrl}
+              alt="AWS Architecture Diagram"
+              fill
+              className="object-contain"
+              priority
+            />
+            <div className="diagram-overlay absolute inset-0">
+              {/* Bronze Data Popover */}
+              <Popover>
+                <PopoverTrigger asChild>
                   <div
-                    id="bronze-info-badge"
-                    className="absolute right-0 top-0 flex h-5 w-5 items-center justify-center rounded-full bg-amber-500 text-white"
-                    style={{ transform: 'translate(50%, -50%)' }}
+                    className="absolute cursor-pointer border-2 border-transparent transition-colors hover:border-accent"
+                    style={{
+                      top: '32%',
+                      left: '63%',
+                      width: '14%',
+                      height: '16%',
+                    }}
                   >
-                    !
+                    <div
+                      id="bronze-info-badge"
+                      className="absolute right-0 top-0 flex h-5 w-5 items-center justify-center rounded-full bg-amber-500 text-white"
+                      style={{ transform: 'translate(50%, -50%)' }}
+                    >
+                      !
+                    </div>
                   </div>
-                </div>
-              </PopoverTrigger>
-              <PopoverContent className="w-80">
-                <div className="grid gap-4">
-                  <div className="space-y-2">
-                    <h4 className="font-medium leading-none text-primary">
-                      Raw ingestion
-                    </h4>
-                    <ul className="list-disc pl-4 text-sm text-muted-foreground">
-                      <li>
-                        batch and streaming data stored in S3 with source
-                        metadata and timestamps
-                      </li>
-                      <li>
-                        ingestion via Glue jobs and optional Kafka / IoT streams
-                      </li>
-                    </ul>
+                </PopoverTrigger>
+                <PopoverContent className="w-80">
+                  <div className="grid gap-4">
+                    <div className="space-y-2">
+                      <h4 className="font-medium leading-none text-primary">
+                        Raw ingestion
+                      </h4>
+                      <ul className="list-disc pl-4 text-sm text-muted-foreground">
+                        <li>
+                          batch and streaming data stored in S3 with source
+                          metadata and timestamps
+                        </li>
+                        <li>
+                          ingestion via Glue jobs and optional Kafka / IoT
+                          streams
+                        </li>
+                      </ul>
+                    </div>
                   </div>
-                </div>
-              </PopoverContent>
-            </Popover>
+                </PopoverContent>
+              </Popover>
+            </div>
           </div>
         </div>
       </div>
