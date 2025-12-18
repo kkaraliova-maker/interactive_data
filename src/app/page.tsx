@@ -43,17 +43,16 @@ export default function Home() {
                 left: '23%',
                 width: '10%',
                 height: '60%',
-                position: 'relative',
               }}
             >
               {/* Bronze Data Badge */}
               <div
                 className="group absolute"
                 style={{
-                  top: '49%',
-                  left: '25%',
-                  width: '60%',
-                  height: '25%',
+                  top: '55%',
+                  left: '40%',
+                  width: '40%',
+                  height: '15%',
                 }}
               >
                 <Popover>
@@ -94,10 +93,10 @@ export default function Home() {
               <div
                 className="group absolute"
                 style={{
-                  top: '25%',
-                  left: '25%',
-                  width: '60%',
-                  height: '25%',
+                  top: '28%',
+                  left: '40%',
+                  width: '40%',
+                  height: '15%',
                 }}
               >
                 <Popover>
@@ -136,10 +135,10 @@ export default function Home() {
               <div
                 className="group absolute"
                 style={{
-                  top: '0%',
-                  left: '25%',
-                  width: '60%',
-                  height: '25%',
+                  top: '2%',
+                  left: '40%',
+                  width: '40%',
+                  height: '15%',
                 }}
               >
                 <Popover>
