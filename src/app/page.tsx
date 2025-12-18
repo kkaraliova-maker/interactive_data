@@ -36,10 +36,10 @@ export default function Home() {
               src={architectureImage.imageUrl}
               alt="AWS Architecture Diagram"
               fill
-              className="object-contain"
+              className="object-cover"
               priority
             />
-            <div className="diagram-overlay absolute inset-0">
+            <div className="diagram-overlay absolute inset-0 z-10">
               {/* Hotspots will be added here */}
             </div>
           </div>
