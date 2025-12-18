@@ -89,7 +89,7 @@ export default function Home() {
                         <li>
                           schema enforcement, deduplication, standardization
                         </li>
-                        <li>
+<li>
                           structured datasets aligned with the domain model
                         </li>
                       </ul>
@@ -101,6 +101,7 @@ export default function Home() {
                 <S3Bucket
                   name="Bronze"
                   position={{ top: '55%', left: '40%', width: '40%', height: '15%' }}
+                  showInfoBadge={true}
                   popoverContent={
                     <div className="space-y-2">
                       <h4 className="font-medium leading-none">

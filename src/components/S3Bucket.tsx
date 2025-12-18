@@ -4,6 +4,7 @@ import {
   PopoverContent,
   PopoverTrigger,
 } from '@/components/ui/popover';
+import { Info } from 'lucide-react';
 import React from 'react';
 
 type S3BucketProps = {
@@ -15,9 +16,15 @@ type S3BucketProps = {
     height: string;
   };
   popoverContent: React.ReactNode;
+  showInfoBadge?: boolean;
 };
 
-export function S3Bucket({ name, position, popoverContent }: S3BucketProps) {
+export function S3Bucket({
+  name,
+  position,
+  popoverContent,
+  showInfoBadge = false,
+}: S3BucketProps) {
   return (
     <div
       className="group absolute"
@@ -25,24 +32,26 @@ export function S3Bucket({ name, position, popoverContent }: S3BucketProps) {
       data-container="ComponentContainer"
       data-component={name}
     >
-      <div data-container="InteractiveLayer">
-        <Popover>
-          <PopoverTrigger
-            asChild
-            id={`${name.toLowerCase()}-info-badge`}
-            className="absolute right-0 top-0 h-full w-full cursor-pointer"
-          >
-            <div className="relative h-full w-full">
-              <div className="absolute right-0 top-0 flex h-5 w-5 items-center justify-center rounded-full bg-orange-500 text-white">
-                !
+      {showInfoBadge && (
+        <div data-container="InteractiveLayer">
+          <Popover>
+            <PopoverTrigger
+              asChild
+              id={`${name.toLowerCase()}-info-badge`}
+              className="absolute right-0 top-0 h-full w-full cursor-pointer"
+            >
+              <div className="relative h-full w-full">
+                <div className="absolute right-0 top-0 flex h-5 w-5 -translate-x-1 translate-y-1 items-center justify-center rounded-full bg-blue-500 text-white">
+                  <Info className="h-3 w-3" />
+                </div>
               </div>
-            </div>
-          </PopoverTrigger>
-          <PopoverContent className="w-80">
-            <div className="grid gap-4">{popoverContent}</div>
-          </PopoverContent>
-        </Popover>
-      </div>
+            </PopoverTrigger>
+            <PopoverContent className="w-80">
+              <div className="grid gap-4">{popoverContent}</div>
+            </PopoverContent>
+          </Popover>
+        </div>
+      )}
     </div>
   );
 }
