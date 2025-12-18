@@ -36,7 +36,7 @@ export default function Home() {
               src={architectureImage.imageUrl}
               alt="AWS Architecture Diagram"
               fill
-              className="object-cover"
+              className="object-fill"
               priority
             />
             <div className="diagram-overlay absolute inset-0 z-10">
