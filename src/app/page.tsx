@@ -36,118 +36,133 @@ export default function Home() {
 
           <div className="diagram-overlay absolute inset-0 z-10">
             {/* Bronze Data Badge */}
-            <Popover>
-              <PopoverTrigger
-                asChild
-                id="bronze-info-badge"
-                className="group absolute"
-                style={{
-                  top: '32%',
-                  left: '65.5%',
-                  width: '6%',
-                  height: '8%',
-                }}
-              >
-                <div className="relative h-full w-full cursor-pointer">
-                  <div className="absolute right-0 top-0 flex h-5 w-5 items-center justify-center rounded-full bg-orange-500 text-white">
-                    !
+            <div
+              className="group absolute"
+              style={{
+                top: '32%',
+                left: '65.5%',
+                width: '6%',
+                height: '8%',
+              }}
+            >
+              <Popover>
+                <PopoverTrigger
+                  asChild
+                  id="bronze-info-badge"
+                  className="absolute right-0 top-0 h-full w-full cursor-pointer"
+                >
+                  <div className="relative h-full w-full">
+                    <div className="absolute right-0 top-0 flex h-5 w-5 items-center justify-center rounded-full bg-orange-500 text-white">
+                      !
+                    </div>
                   </div>
-                </div>
-              </PopoverTrigger>
-              <PopoverContent className="w-80">
-                <div className="grid gap-4">
-                  <div className="space-y-2">
-                    <h4 className="font-medium leading-none">Raw ingestion</h4>
-                    <ul className="list-disc pl-4 text-sm text-muted-foreground">
-                      <li>
-                        batch and streaming data stored in S3 with source
-                        metadata and timestamps
-                      </li>
-                      <li>
-                        ingestion via Glue jobs and optional Kafka / IoT streams
-                      </li>
-                    </ul>
+                </PopoverTrigger>
+                <PopoverContent className="w-80">
+                  <div className="grid gap-4">
+                    <div className="space-y-2">
+                      <h4 className="font-medium leading-none">
+                        Raw ingestion
+                      </h4>
+                      <ul className="list-disc pl-4 text-sm text-muted-foreground">
+                        <li>
+                          batch and streaming data stored in S3 with source
+                          metadata and timestamps
+                        </li>
+                        <li>
+                          ingestion via Glue jobs and optional Kafka / IoT
+                          streams
+                        </li>
+                      </ul>
+                    </div>
                   </div>
-                </div>
-              </PopoverContent>
-            </Popover>
+                </PopoverContent>
+              </Popover>
+            </div>
 
             {/* Silver Data Badge */}
-            <Popover>
-              <PopoverTrigger
-                asChild
-                id="silver-info-badge"
-                className="group absolute"
-                style={{
-                  top: '48%',
-                  left: '45.5%',
-                  width: '6%',
-                  height: '8%',
-                }}
-              >
-                <div className="relative h-full w-full cursor-pointer">
-                  <div className="absolute right-0 top-0 flex h-5 w-5 items-center justify-center rounded-full bg-orange-500 text-white">
-                    !
+            <div
+              className="group absolute"
+              style={{
+                top: '48%',
+                left: '45.5%',
+                width: '6%',
+                height: '8%',
+              }}
+            >
+              <Popover>
+                <PopoverTrigger
+                  asChild
+                  id="silver-info-badge"
+                  className="absolute right-0 top-0 h-full w-full cursor-pointer"
+                >
+                  <div className="relative h-full w-full">
+                    <div className="absolute right-0 top-0 flex h-5 w-5 items-center justify-center rounded-full bg-orange-500 text-white">
+                      !
+                    </div>
                   </div>
-                </div>
-              </PopoverTrigger>
-              <PopoverContent className="w-80">
-                <div className="grid gap-4">
-                  <div className="space-y-2">
-                    <h4 className="font-medium leading-none">
-                      Cleaned and structured
-                    </h4>
-                    <ul className="list-disc pl-4 text-sm text-muted-foreground">
-                      <li>
-                        schema enforcement, deduplication, standardization
-                      </li>
-                      <li>
-                        structured datasets aligned with the domain model
-                      </li>
-                    </ul>
+                </PopoverTrigger>
+                <PopoverContent className="w-80">
+                  <div className="grid gap-4">
+                    <div className="space-y-2">
+                      <h4 className="font-medium leading-none">
+                        Cleaned and structured
+                      </h4>
+                      <ul className="list-disc pl-4 text-sm text-muted-foreground">
+                        <li>
+                          schema enforcement, deduplication, standardization
+                        </li>
+                        <li>
+                          structured datasets aligned with the domain model
+                        </li>
+                      </ul>
+                    </div>
                   </div>
-                </div>
-              </PopoverContent>
-            </Popover>
+                </PopoverContent>
+              </Popover>
+            </div>
 
             {/* Gold Data Badge */}
-            <Popover>
-              <PopoverTrigger
-                asChild
-                id="gold-info-badge"
-                className="group absolute"
-                style={{
-                  top: '65%',
-                  left: '25.5%',
-                  width: '6%',
-                  height: '8%',
-                }}
-              >
-                <div className="relative h-full w-full cursor-pointer">
-                  <div className="absolute right-0 top-0 flex h-5 w-5 items-center justify-center rounded-full bg-orange-500 text-white">
-                    !
+            <div
+              className="group absolute"
+              style={{
+                top: '65%',
+                left: '25.5%',
+                width: '6%',
+                height: '8%',
+              }}
+            >
+              <Popover>
+                <PopoverTrigger
+                  asChild
+                  id="gold-info-badge"
+                  className="absolute right-0 top-0 h-full w-full cursor-pointer"
+                >
+                  <div className="relative h-full w-full">
+                    <div className="absolute right-0 top-0 flex h-5 w-5 items-center justify-center rounded-full bg-orange-500 text-white">
+                      !
+                    </div>
                   </div>
-                </div>
-              </PopoverTrigger>
-              <PopoverContent className="w-80">
-                <div className="grid gap-4">
-                  <div className="space-y-2">
-                    <h4 className="font-medium leading-none">
-                      Aggregated and ML-ready
-                    </h4>
-                    <ul className="list-disc pl-4 text-sm text-muted-foreground">
-                      <li>
-                        business metrics, operational KPIs, and feature tables
-                      </li>
-                      <li>
-                        business logic applied (turnaround windows, SLA
-                        intervals, delay outcomes)
-                      </li>
-                    </ul>
+                </PopoverTrigger>
+                <PopoverContent className="w-80">
+                  <div className="grid gap-4">
+                    <div className="space-y-2">
+                      <h4 className="font-medium leading-none">
+                        Aggregated and ML-ready
+                      </h4>
+                      <ul className="list-disc pl-4 text-sm text-muted-foreground">
+                        <li>
+                          business metrics, operational KPIs, and feature tables
+                        </li>
+                        <li>
+                          business logic applied (turnaround windows, SLA
+                          intervals, delay outcomes)
+                        </li>
+                      </ul>
+                    </div>
                   </div>
-                </div>
-              </PopoverContent>
-            </Popover>
+                </PopoverContent>
+              </Popover>
+            </div>
           </div>
         </div>
       </div>
