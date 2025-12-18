@@ -33,10 +33,10 @@ export default function Home() {
                 <div
                   className="group absolute cursor-pointer"
                   style={{
-                    top: '32%',
-                    left: '63%',
-                    width: '14%',
-                    height: '16%',
+                    top: '29%',
+                    left: '65%',
+                    width: '10%',
+                    height: '13%',
                   }}
                 >
                   <div
