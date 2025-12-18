@@ -5,7 +5,6 @@ import {
   PopoverContent,
   PopoverTrigger,
 } from '@/components/ui/popover';
-import { Button } from '@/components/ui/button';
 
 export default function Home() {
   const architectureImage = PlaceHolderImages.find(
@@ -41,12 +40,12 @@ export default function Home() {
           <Popover>
             <PopoverTrigger asChild>
               <div
-                className="absolute"
+                className="absolute border-2 border-transparent hover:border-accent transition-colors"
                 style={{
-                  top: '40%',
-                  left: '18%',
-                  width: '10%',
-                  height: '20%',
+                  top: '32%',
+                  left: '63%',
+                  width: '14%',
+                  height: '16%',
                   cursor: 'pointer',
                 }}
               />
@@ -59,11 +58,11 @@ export default function Home() {
                   </h4>
                   <ul className="list-disc pl-4 text-sm text-muted-foreground">
                     <li>
-                      Batch and streaming data stored in S3 with source
-                      metadata and timestamps.
+                      batch and streaming data stored in S3 with source
+                      metadata and timestamps
                     </li>
                     <li>
-                      Ingestion via Glue jobs and optional Kafka / IoT streams.
+                      ingestion via Glue jobs and optional Kafka / IoT streams
                     </li>
                   </ul>
                 </div>
