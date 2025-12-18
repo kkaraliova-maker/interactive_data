@@ -22,9 +22,6 @@ export default function Home() {
           <h1 className="text-3xl lg:text-4xl font-bold font-headline text-primary">
             Interactive AWS Data Flow
           </h1>
-          <p className="text-muted-foreground mt-2">
-            An interactive diagram of an AWS data processing pipeline.
-          </p>
         </header>
         <Card className="overflow-hidden shadow-2xl border-2">
           <CardContent className="p-0">
