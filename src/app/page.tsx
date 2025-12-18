@@ -41,14 +41,14 @@ export default function Home() {
                 id="bronze-info-badge"
                 className="group absolute"
                 style={{
-                  top: '29%',
-                  left: '65%',
-                  width: '3%',
-                  height: '5%',
+                  top: '32%',
+                  left: '65.5%',
+                  width: '6%',
+                  height: '8%',
                 }}
               >
-                <div className="flex h-full w-full cursor-pointer items-start justify-end">
-                  <div className="flex h-5 w-5 items-center justify-center rounded-full bg-orange-500 text-white">
+                <div className="relative h-full w-full cursor-pointer">
+                  <div className="absolute right-0 top-0 flex h-5 w-5 items-center justify-center rounded-full bg-orange-500 text-white">
                     !
                   </div>
                 </div>
