@@ -31,7 +31,6 @@ export default function Home() {
           )}
 
           <div className="diagram-overlay absolute inset-0 z-10">
-
             {/* Domain: AWS Cloud */}
             <div
               className="group absolute"
@@ -57,7 +56,8 @@ export default function Home() {
                 {/* Component: Gold Bucket */}
                 <S3Bucket
                   name="Gold"
-                  position={{ top: '2%', left: '40%', width: '40%', height: '15%' }}
+                  position={{ top: '2%', left: '0', width: '100%', height: '25%' }}
+                  showInfoBadge={true}
                   popoverContent={
                     <div className="space-y-2">
                       <h4 className="font-medium leading-none">
@@ -79,7 +79,8 @@ export default function Home() {
                 {/* Component: Silver Bucket */}
                 <S3Bucket
                   name="Silver"
-                  position={{ top: '28%', left: '40%', width: '40%', height: '15%' }}
+                  position={{ top: '28%', left: '0', width: '100%', height: '25%' }}
+                  showInfoBadge={true}
                   popoverContent={
                     <div className="space-y-2">
                       <h4 className="font-medium leading-none">
@@ -89,18 +90,18 @@ export default function Home() {
                         <li>
                           schema enforcement, deduplication, standardization
                         </li>
-<li>
+                        <li>
                           structured datasets aligned with the domain model
                         </li>
                       </ul>
                     </div>
                   }
                 />
-                
+
                 {/* Component: Bronze Bucket */}
                 <S3Bucket
                   name="Bronze"
-                  position={{ top: '55%', left: '40%', width: '40%', height: '15%' }}
+                  position={{ top: '55%', left: '0', width: '100%', height: '25%' }}
                   showInfoBadge={true}
                   popoverContent={
                     <div className="space-y-2">
