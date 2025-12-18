@@ -9,63 +9,51 @@ import React from 'react';
 
 type S3BucketProps = {
   name: string;
-  position: {
-    top: string;
-    left: string;
-    width: string;
-    height: string;
-  };
   popoverContent: React.ReactNode;
-  showInfoBadge?: boolean;
+  svgProps: React.SVGProps<SVGGElement>;
 };
 
-export function S3Bucket({
-  name,
-  position,
-  popoverContent,
-  showInfoBadge = false,
-}: S3BucketProps) {
+export function S3Bucket({ name, popoverContent, svgProps }: S3BucketProps) {
   return (
-    <div
-      className="group absolute"
-      style={position}
+    <g
       data-container="ComponentContainer"
       data-component={name}
+      {...svgProps}
+      className="group"
     >
-      <div
-        className="relative h-full w-full"
-        data-role="visual-anchor"
-        style={{ left: '40%', width: '40%', height: '70%' }}
-      >
-        {showInfoBadge && (
-          <div
+      <Popover>
+        <PopoverTrigger asChild>
+          <g
             data-container="InteractiveLayer"
-            className="absolute right-0 top-0"
-            style={{
-              width: '20px',
-              height: '20px',
-              transform: 'translate(25%, -25%)',
-            }}
+            className="cursor-pointer"
           >
-            <Popover>
-              <PopoverTrigger
-                asChild
-                id={`${name.toLowerCase()}-info-badge`}
-                className="h-full w-full cursor-pointer"
+            {/* Transparent rectangle for hover area */}
+            <rect width="100%" height="100%" fill="transparent" />
+
+            {/* Info Badge */}
+            <g transform="translate(95, 5) scale(1.5)">
+              <circle
+                cx="10"
+                cy="10"
+                r="10"
+                className="fill-blue-500 opacity-0 transition-opacity group-hover:opacity-100"
+              />
+              <text
+                x="10"
+                y="10"
+                textAnchor="middle"
+                dy=".3em"
+                className="fill-white font-bold text-[10px] opacity-0 transition-opacity group-hover:opacity-100"
               >
-                <div className="relative h-full w-full">
-                  <div className="absolute right-0 top-0 flex h-5 w-5 items-center justify-center rounded-full bg-blue-500 text-white">
-                    <Info className="h-3 w-3" />
-                  </div>
-                </div>
-              </PopoverTrigger>
-              <PopoverContent className="w-80">
-                <div className="grid gap-4">{popoverContent}</div>
-              </PopoverContent>
-            </Popover>
-          </div>
-        )}
-      </div>
-    </div>
+                !
+              </text>
+            </g>
+          </g>
+        </PopoverTrigger>
+        <PopoverContent className="w-80">
+          <div className="grid gap-4">{popoverContent}</div>
+        </PopoverContent>
+      </Popover>
+    </g>
   );
 }

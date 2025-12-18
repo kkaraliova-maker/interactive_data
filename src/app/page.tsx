@@ -9,7 +9,10 @@ export default function Home() {
   );
 
   return (
-    <main className="flex min-h-screen w-full flex-col items-center justify-center bg-background p-4 sm:p-6 md:p-8" data-container="DiagramRoot">
+    <main
+      className="flex min-h-screen w-full flex-col items-center justify-center bg-background p-4 sm:p-6 md:p-8"
+      data-container="DiagramRoot"
+    >
       <div className="w-full max-w-7xl">
         <header className="mb-8 text-center">
           <h1 className="text-3xl font-bold text-primary lg:text-4xl">
@@ -31,33 +34,17 @@ export default function Home() {
           )}
 
           <div className="diagram-overlay absolute inset-0 z-10">
-            {/* Domain: AWS Cloud */}
-            <div
-              className="group absolute"
-              style={{
-                top: '25%',
-                left: '23%',
-                width: '54%',
-                height: '60%',
-              }}
+            <svg
+              viewBox="0 0 1600 900"
+              className="absolute left-0 top-0 h-full w-full"
               data-container="DomainContainer"
               data-domain="AWS Cloud"
             >
               {/* Service: S3 */}
-              <div
-                className="group absolute h-full"
-                style={{
-                  left: '0%',
-                  width: '18.5%',
-                }}
-                data-container="ServiceContainer"
-                data-service="S3"
-              >
+              <g data-container="ServiceContainer" data-service="S3">
                 {/* Component: Gold Bucket */}
                 <S3Bucket
                   name="Gold"
-                  position={{ top: '2%', left: '0', width: '100%', height: '25%' }}
-                  showInfoBadge={true}
                   popoverContent={
                     <div className="space-y-2">
                       <h4 className="font-medium leading-none">
@@ -74,13 +61,17 @@ export default function Home() {
                       </ul>
                     </div>
                   }
+                  svgProps={{
+                    x: "370",
+                    y: "300",
+                    width: "120",
+                    height: "120",
+                  }}
                 />
 
                 {/* Component: Silver Bucket */}
                 <S3Bucket
                   name="Silver"
-                  position={{ top: '28%', left: '0', width: '100%', height: '25%' }}
-                  showInfoBadge={true}
                   popoverContent={
                     <div className="space-y-2">
                       <h4 className="font-medium leading-none">
@@ -96,13 +87,17 @@ export default function Home() {
                       </ul>
                     </div>
                   }
+                  svgProps={{
+                    x: "370",
+                    y: "475",
+                    width: "120",
+                    height: "120",
+                  }}
                 />
 
                 {/* Component: Bronze Bucket */}
                 <S3Bucket
                   name="Bronze"
-                  position={{ top: '55%', left: '0', width: '100%', height: '25%' }}
-                  showInfoBadge={true}
                   popoverContent={
                     <div className="space-y-2">
                       <h4 className="font-medium leading-none">
@@ -120,9 +115,15 @@ export default function Home() {
                       </ul>
                     </div>
                   }
+                  svgProps={{
+                    x: "370",
+                    y: "650",
+                    width: "120",
+                    height: "120",
+                  }}
                 />
-              </div>
-            </div>
+              </g>
+            </svg>
           </div>
         </div>
       </div>
