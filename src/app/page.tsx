@@ -33,97 +33,94 @@ export default function Home() {
             />
           )}
 
-          <div className="diagram-overlay absolute inset-0 z-10">
-            <svg
-              viewBox="0 0 1600 900"
-              className="absolute left-0 top-0 h-full w-full"
-              data-container="DomainContainer"
-              data-domain="AWS Cloud"
+          <div
+            className="diagram-overlay absolute inset-0 z-10"
+            data-container="DomainContainer"
+            data-domain="AWS Cloud"
+          >
+            <div
+              className="absolute w-full h-full"
+              data-container="ServiceContainer"
+              data-service="S3"
             >
-              {/* Service: S3 */}
-              <g data-container="ServiceContainer" data-service="S3">
-                {/* Component: Gold Bucket */}
-                <S3Bucket
-                  name="Gold"
-                  popoverContent={
-                    <div className="space-y-2">
-                      <h4 className="font-medium leading-none">
-                        Aggregated and ML-ready
-                      </h4>
-                      <ul className="list-disc pl-4 text-sm text-muted-foreground">
-                        <li>
-                          business metrics, operational KPIs, and feature tables
-                        </li>
-                        <li>
-                          business logic applied (turnaround windows, SLA
-                          intervals, delay outcomes)
-                        </li>
-                      </ul>
-                    </div>
-                  }
-                  svgProps={{
-                    x: "370",
-                    y: "300",
-                    width: "120",
-                    height: "120",
-                  }}
-                />
+              <S3Bucket
+                name="Gold"
+                style={{
+                  position: 'absolute',
+                  left: '23.125%', // 370 / 1600
+                  top: '33.33%', // 300 / 900
+                  width: '7.5%', // 120 / 1600
+                  height: '13.33%', // 120 / 900
+                }}
+                popoverContent={
+                  <div className="space-y-2">
+                    <h4 className="font-medium leading-none">
+                      Aggregated and ML-ready
+                    </h4>
+                    <ul className="list-disc pl-4 text-sm text-muted-foreground">
+                      <li>
+                        business metrics, operational KPIs, and feature tables
+                      </li>
+                      <li>
+                        business logic applied (turnaround windows, SLA
+                        intervals, delay outcomes)
+                      </li>
+                    </ul>
+                  </div>
+                }
+              />
 
-                {/* Component: Silver Bucket */}
-                <S3Bucket
-                  name="Silver"
-                  popoverContent={
-                    <div className="space-y-2">
-                      <h4 className="font-medium leading-none">
-                        Cleaned and structured
-                      </h4>
-                      <ul className="list-disc pl-4 text-sm text-muted-foreground">
-                        <li>
-                          schema enforcement, deduplication, standardization
-                        </li>
-                        <li>
-                          structured datasets aligned with the domain model
-                        </li>
-                      </ul>
-                    </div>
-                  }
-                  svgProps={{
-                    x: "370",
-                    y: "475",
-                    width: "120",
-                    height: "120",
-                  }}
-                />
+              <S3Bucket
+                name="Silver"
+                style={{
+                  position: 'absolute',
+                  left: '23.125%', // 370 / 1600
+                  top: '52.78%', // 475 / 900
+                  width: '7.5%', // 120 / 1600
+                  height: '13.33%', // 120 / 900
+                }}
+                popoverContent={
+                  <div className="space-y-2">
+                    <h4 className="font-medium leading-none">
+                      Cleaned and structured
+                    </h4>
+                    <ul className="list-disc pl-4 text-sm text-muted-foreground">
+                      <li>
+                        schema enforcement, deduplication, standardization
+                      </li>
+                      <li>
+                        structured datasets aligned with the domain model
+                      </li>
+                    </ul>
+                  </div>
+                }
+              />
 
-                {/* Component: Bronze Bucket */}
-                <S3Bucket
-                  name="Bronze"
-                  popoverContent={
-                    <div className="space-y-2">
-                      <h4 className="font-medium leading-none">
-                        Raw ingestion
-                      </h4>
-                      <ul className="list-disc pl-4 text-sm text-muted-foreground">
-                        <li>
-                          batch and streaming data stored in S3 with source
-                          metadata and timestamps
-                        </li>
-                        <li>
-                          ingestion via Glue jobs and optional Kafka / IoT
-                          streams
-                        </li>
-                      </ul>
-                    </div>
-                  }
-                  svgProps={{
-                    x: "370",
-                    y: "650",
-                    width: "120",
-                    height: "120",
-                  }}
-                />
-              </g>
-            </svg>
+              <S3Bucket
+                name="Bronze"
+                style={{
+                  position: 'absolute',
+                  left: '23.125%', // 370 / 1600
+                  top: '72.22%', // 650 / 900
+                  width: '7.5%', // 120 / 1600
+                  height: '13.33%', // 120 / 900
+                }}
+                popoverContent={
+                  <div className="space-y-2">
+                    <h4 className="font-medium leading-none">Raw ingestion</h4>
+                    <ul className="list-disc pl-4 text-sm text-muted-foreground">
+                      <li>
+                        batch and streaming data stored in S3 with source
+                        metadata and timestamps
+                      </li>
+                      <li>
+                        ingestion via Glue jobs and optional Kafka / IoT streams
+                      </li>
+                    </ul>
+                  </div>
+                }
+              />
+            </div>
           </div>
         </div>
       </div>

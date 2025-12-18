@@ -4,56 +4,42 @@ import {
   PopoverContent,
   PopoverTrigger,
 } from '@/components/ui/popover';
-import { Info } from 'lucide-react';
 import React from 'react';
 
 type S3BucketProps = {
   name: string;
   popoverContent: React.ReactNode;
-  svgProps: React.SVGProps<SVGGElement>;
+  style: React.CSSProperties;
 };
 
-export function S3Bucket({ name, popoverContent, svgProps }: S3BucketProps) {
+export function S3Bucket({ name, popoverContent, style }: S3BucketProps) {
   return (
-    <g
+    <div
       data-container="ComponentContainer"
       data-component={name}
-      {...svgProps}
+      style={style}
       className="group"
     >
       <Popover>
         <PopoverTrigger asChild>
-          <g
+          <div
             data-container="InteractiveLayer"
-            className="cursor-pointer"
+            className="absolute top-[6px] right-[6px] h-6 w-6 cursor-pointer"
           >
-            {/* Transparent rectangle for hover area */}
-            <rect width="100%" height="100%" fill="transparent" />
-
-            {/* Info Badge */}
-            <g transform="translate(95, 5) scale(1.5)">
-              <circle
-                cx="10"
-                cy="10"
-                r="10"
-                className="fill-blue-500 opacity-0 transition-opacity group-hover:opacity-100"
-              />
-              <text
-                x="10"
-                y="10"
-                textAnchor="middle"
-                dy=".3em"
-                className="fill-white font-bold text-[10px] opacity-0 transition-opacity group-hover:opacity-100"
-              >
+            <div className="relative w-full h-full">
+              <div
+                className="absolute w-full h-full rounded-full bg-orange-500 opacity-0 transition-opacity group-hover:opacity-100"
+              ></div>
+              <span className="absolute inset-0 flex items-center justify-center font-bold text-white text-sm opacity-0 transition-opacity group-hover:opacity-100">
                 !
-              </text>
-            </g>
-          </g>
+              </span>
+            </div>
+          </div>
         </PopoverTrigger>
         <PopoverContent className="w-80">
           <div className="grid gap-4">{popoverContent}</div>
         </PopoverContent>
       </Popover>
-    </g>
+    </div>
   );
 }
