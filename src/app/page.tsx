@@ -48,7 +48,16 @@ export default function Home() {
                   height: '16%',
                   cursor: 'pointer',
                 }}
-              />
+              >
+                {/* Info Badge */}
+                <div
+                  id="bronze-info-badge"
+                  className="absolute top-0 right-0 flex h-5 w-5 items-center justify-center rounded-full bg-amber-500 text-white"
+                  style={{ transform: 'translate(50%, -50%)' }}
+                >
+                  !
+                </div>
+              </div>
             </PopoverTrigger>
             <PopoverContent className="w-80">
               <div className="grid gap-4">
