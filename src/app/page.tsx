@@ -192,6 +192,10 @@ export default function Home() {
 
 <svg className="arrow-write pro" width="350" height="20" viewBox="0 0 510 20" style={{top: '230px', left: '550px'}}><defs><marker id="arrowhead-black" markerWidth="10" markerHeight="7" refX="0" refY="3.5" orient="auto"><polygon points="0 0, 10 3.5, 0 7" fill="black"></polygon></marker></defs><line x1="0" y1="10" x2="450" y2="10" stroke="#000" strokeWidth="2" markerEnd="url(#arrowhead-black)"></line></svg>
 <div className="arrow-label write-label" style={{top: '230px', left: '650px'}}>Write</div>
+
+<svg className="arrow-animated schema-pro" width="335" height="40" viewBox="0 0 335 40" style={{top: '235px', left: '540px'}}><defs><marker id="arrowhead" markerWidth="10" markerHeight="7" refX="10" refY="3.5" orient="auto"><polygon points="10 0, 0 3.5, 10 7"></polygon></marker></defs><line x1="10" y1="20" x2="315" y2="20" stroke="#FFAE00" strokeWidth="2" strokeDasharray="5,5" markerEnd="url(#arrowhead)"></line></svg>
+<div className="arrow-label read-label schema-pro" style={{top: '245px', left: '720px'}}>Read schema</div>
+
 <svg className="arrow-read" width="420" height="320" viewBox="0 0 420 320" style={{top: '265px', left: '625px'}}><defs><marker id="arrowhead-blue" markerWidth="10" markerHeight="7" refX="0" refY="3.5" orient="auto"><polygon points="0 0, 10 3.5, 0 7" fill="#4B8BBE"></polygon></marker></defs><path d="M250 5 L 20 5 L 20 45" stroke="#4B8BBE" strokeWidth="2" fill="none" strokeDasharray="5,5" markerEnd="url(#arrowhead-blue)"></path></svg>
 <div className="arrow-label read-label pro" style={{top: '260px', left: '700px'}}>Read</div>
 
