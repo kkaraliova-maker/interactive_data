@@ -139,7 +139,7 @@ export default function Home() {
         </defs>
         <line x1="10" y1="175" x2="10" y2="10" stroke="red" strokeWidth="2" strokeDasharray="5,5" markerStart="url(#arrowhead-red-up)" markerEnd="url(#arrowhead-red-down)"></line>
       </svg>
-      <div className="arrow-label" style={{ top: '565px', left: '610px' }}>Trigger &amp; wait</div>
+      <div className="arrow-label" style={{ top: '425px', left: '640px' }}>Trigger &amp; wait</div>
 
       <svg className="arrow-animated-red thirth" width="20" height="250" viewBox="0 0 20 230" style={{top: '500px', left: '765px'}}>
         <defs>
@@ -166,7 +166,7 @@ export default function Home() {
         </defs>
         <line x1="10" y1="80" x2="10" y2="10" stroke="red" strokeWidth="2" strokeDasharray="5,5" markerStart="url(#arrowhead-red-up)" markerEnd="url(#arrowhead-red-down)"></line>
       </svg>
-      <div className="arrow-label" style={{ top: '550px', left: '735px' }}>Trigger &amp; wait</div>
+      <div className="arrow-label" style={{ top: '530px', left: '745px' }}>Trigger &amp; wait</div>
 
       {/* DATA SOURCES */}
       <aside className="data-sources">
