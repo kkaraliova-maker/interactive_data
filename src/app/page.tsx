@@ -41,105 +41,93 @@ export default function Home() {
           markerEnd="url(#arrowhead)"
         />
       </svg>
-      {/* Red Arrow 1 (to Ingestion) */}
-      <div className="red-arrow-container" style={{left: '370px'}}>
-        <svg
-          className="arrow-animated-red"
-          width="20"
-          height="160"
-          viewBox="0 0 20 160"
-        >
-          <defs>
-            <marker
-              id="arrowhead-red"
-              markerWidth="10"
-              markerHeight="7"
-              refX="3.5"
-              refY="7"
-              orient="auto"
-            >
-              <polygon points="3.5 0, 7 7, 0 7" fill="red" />
-            </marker>
-          </defs>
-          <line
-            x1="10"
-            y1="150"
-            x2="10"
-            y2="10"
-            stroke="red"
-            strokeWidth="2"
-            strokeDasharray="5,5"
-            markerEnd="url(#arrowhead-red)"
-          />
-        </svg>
-        <div className="red-arrow-label">Trigger & wait</div>
-      </div>
 
-      {/* Red Arrow 2 (to Processing) */}
-      <div className="red-arrow-container" style={{left: '495px'}}>
-        <svg
-          className="arrow-animated-red"
-          width="20"
-          height="160"
-          viewBox="0 0 20 160"
-        >
-          <line
-            x1="10"
-            y1="150"
-            x2="10"
-            y2="10"
-            stroke="red"
-            strokeWidth="2"
-            strokeDasharray="5,5"
-            markerEnd="url(#arrowhead-red)"
-          />
-        </svg>
-        <div className="red-arrow-label">Trigger & wait</div>
-      </div>
+      {/* Red Arrows to Airflow */}
+      <svg
+        className="absolute top-0 left-0 w-full h-full pointer-events-none"
+        style={{zIndex: 10}}
+      >
+        <defs>
+          <marker
+            id="arrowhead-red-start"
+            markerWidth="7"
+            markerHeight="7"
+            refX="7"
+            refY="3.5"
+            orient="auto"
+          >
+            <polygon points="7 3.5, 0 7, 0 0" fill="red" />
+          </marker>
+          <marker
+            id="arrowhead-red-end"
+            markerWidth="7"
+            markerHeight="7"
+            refX="0"
+            refY="3.5"
+            orient="auto"
+          >
+            <polygon points="0 3.5, 7 7, 7 0" fill="red" />
+          </marker>
+        </defs>
 
-      {/* Red Arrow 3 (to Aggregation) */}
-      <div className="red-arrow-container" style={{left: '620px'}}>
-        <svg
+        {/* Arrow from Ingestion to Airflow */}
+        <line
+          x1="375"
+          y1="470"
+          x2="500"
+          y2="690"
+          stroke="red"
+          strokeWidth="2"
+          strokeDasharray="5,5"
+          markerStart="url(#arrowhead-red-start)"
+          markerEnd="url(#arrowhead-red-end)"
           className="arrow-animated-red"
-          width="20"
-          height="160"
-          viewBox="0 0 20 160"
-        >
-          <line
-            x1="10"
-            y1="150"
-            x2="10"
-            y2="10"
-            stroke="red"
-            strokeWidth="2"
-            strokeDasharray="5,5"
-            markerEnd="url(#arrowhead-red)"
-          />
-        </svg>
-        <div className="red-arrow-label">Trigger & wait</div>
-      </div>
+        />
+        {/* Arrow from Processing to Airflow */}
+        <line
+          x1="500"
+          y1="470"
+          x2="550"
+          y2="690"
+          stroke="red"
+          strokeWidth="2"
+          strokeDasharray="5,5"
+          markerStart="url(#arrowhead-red-start)"
+          markerEnd="url(#arrowhead-red-end)"
+          className="arrow-animated-red"
+        />
+        {/* Arrow from Aggregation to Airflow */}
+        <line
+          x1="625"
+          y1="470"
+          x2="600"
+          y2="690"
+          stroke="red"
+          strokeWidth="2"
+          strokeDasharray="5,5"
+          markerStart="url(#arrowhead-red-start)"
+          markerEnd="url(#arrowhead-red-end)"
+          className="arrow-animated-red"
+        />
+        {/* Arrow from Export to Airflow */}
+        <line
+          x1="750"
+          y1="470"
+          x2="650"
+          y2="690"
+          stroke="red"
+          strokeWidth="2"
+          strokeDasharray="5,5"
+          markerStart="url(#arrowhead-red-start)"
+          markerEnd="url(#arrowhead-red-end)"
+          className="arrow-animated-red"
+        />
+      </svg>
+      <div className="red-arrow-label" style={{position: 'absolute', top: '560px', left: '420px', zIndex: 11}}>Trigger & wait</div>
+      <div className="red-arrow-label" style={{position: 'absolute', top: '560px', left: '510px', zIndex: 11}}>Trigger & wait</div>
+      <div className="red-arrow-label" style={{position: 'absolute', top: '560px', left: '600px', zIndex: 11}}>Trigger & wait</div>
+      <div className="red-arrow-label" style={{position: 'absolute', top: '560px', left: '690px', zIndex: 11}}>Trigger & wait</div>
 
-      {/* Red Arrow 4 (to Export) */}
-      <div className="red-arrow-container" style={{left: '745px'}}>
-        <svg
-          className="arrow-animated-red"
-          width="20"
-          height="160"
-          viewBox="0 0 20 160"
-        >
-          <line
-            x1="10"
-            y1="150"
-            x2="10"
-            y2="10"
-            stroke="red"
-            strokeWidth="2"
-            strokeDasharray="5,5"
-            markerEnd="url(#arrowhead-red)"
-          />
-        </svg>
-        <div className="red-arrow-label">Trigger & wait</div>
-      </div>
       {/* DATA SOURCES */}
       <aside className="data-sources">
         <h3>Data Sources</h3>

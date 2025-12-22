@@ -28,7 +28,7 @@ body {
 
 .arrow-animated {
   position: absolute;
-  top: 145px;
+  top: 135px;
   left: 170px;
   z-index: 10;
   animation: draw-arrow 2s linear infinite;
@@ -370,7 +370,7 @@ body {
 
 .eks-sub.airflow {
   background: #d710101a;
-  width: 40%;
+  width: 50%;
   border: 1px solid #d71010;
 }
 
