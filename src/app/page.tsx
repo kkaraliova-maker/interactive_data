@@ -84,7 +84,7 @@ export default function Home() {
           markerEnd="url(#arrowhead-red-down)"
         />
       </svg>
-      <div className="arrow-label" style={{ top: '430px', left: '360px', width: '60px', background: '#eef0f4' }}>Trigger &amp; wait</div>
+      <div className="arrow-label" style={{ top: '430px', left: '360px', width: '60px', background: '#eef0f4' }}>Trigger & wait</div>
 
 
       <svg className="arrow-animated-red first" width="20" height="490" viewBox="0 0 20 230" style={{top: '200px', left: '515px'}}>
@@ -112,7 +112,7 @@ export default function Home() {
         </defs>
         <line x1="10" y1="262" x2="10" y2="10" stroke="red" strokeWidth="2" strokeDasharray="5,5" markerStart="url(#arrowhead-red-up)" markerEnd="url(#arrowhead-red-down)"></line>
       </svg>
-      <div className="arrow-label" style={{ top: '430px', left: '485px', width: '60px', background: '#eef0f4' }}>Trigger &amp; wait</div>
+      <div className="arrow-label" style={{ top: '430px', left: '485px', width: '60px', background: '#eef0f4' }}>Trigger & wait</div>
 
       <svg className="arrow-animated-red second" width="20" height="210" viewBox="0 0 20 230" style={{top: '425px', left: '640px'}}>
         <defs>
@@ -139,7 +139,7 @@ export default function Home() {
         </defs>
         <line x1="10" y1="175" x2="10" y2="10" stroke="red" strokeWidth="2" strokeDasharray="5,5" markerStart="url(#arrowhead-red-up)" markerEnd="url(#arrowhead-red-down)"></line>
       </svg>
-      <div className="arrow-label" style={{ top: '485px', left: '620px', width: '60px', background: '#eef0f4' }}>Trigger &amp; wait</div>
+      <div className="arrow-label" style={{ top: '485px', left: '620px', width: '60px', background: '#eef0f4' }}>Trigger & wait</div>
 
       <svg className="arrow-animated-red thirth" width="20" height="250" viewBox="0 0 230" style={{top: '500px', left: '765px'}}>
         <defs>
@@ -166,13 +166,13 @@ export default function Home() {
         </defs>
         <line x1="10" y1="80" x2="10" y2="10" stroke="red" strokeWidth="2" strokeDasharray="5,5" markerStart="url(#arrowhead-red-up)" markerEnd="url(#arrowhead-red-down)"></line>
       </svg>
-      <div className="arrow-label" style={{ top: '530px', left: '745px', width: '60px', background: '#eef0f4' }}>Trigger &amp; wait</div>
+      <div className="arrow-label" style={{ top: '530px', left: '745px', width: '60px', background: '#eef0f4' }}>Trigger & wait</div>
 
       {/* Write arrow */}
-      <svg className="arrow-write" width="510" height="20" viewBox="0 0 510 20" style={{top: '150px', left: '425px'}}>
+      <svg className="arrow-write" width="490" height="20" viewBox="0 0 510 20" style={{top: '150px', left: '425px'}}>
           <defs>
-              <marker id="arrowhead-black" markerWidth="10" markerHeight="7" refX="10" refY="3.5" orient="auto">
-                  <polygon points="10 0, 0 3.5, 10 7" fill="black" />
+              <marker id="arrowhead-black" markerWidth="10" markerHeight="7" refX="0" refY="3.5" orient="auto">
+                  <polygon points="0 0, 10 3.5, 0 7" fill="black" />
               </marker>
           </defs>
           <line x1="0" y1="10" x2="450" y2="10" stroke="#000" strokeWidth="2" markerEnd="url(#arrowhead-black)"></line>
