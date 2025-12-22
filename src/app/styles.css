@@ -34,28 +34,6 @@ body {
   animation: draw-arrow 2s linear infinite;
 }
 
-.arrow-animated-red {
-  animation: draw-arrow-red 2s linear infinite;
-}
-
-.red-arrow-container {
-  position: absolute;
-  top: 480px;
-  display: flex;
-  flex-direction: column;
-  align-items: center;
-  gap: 8px;
-  z-index: 10;
-}
-
-.red-arrow-label {
-  font-size: 12px;
-  color: #333;
-  text-align: center;
-  width: 50px;
-  line-height: 1.2;
-}
-
 @keyframes draw-arrow {
   from {
     stroke-dashoffset: 20;
@@ -65,14 +43,6 @@ body {
   }
 }
 
-@keyframes draw-arrow-red {
-  from {
-    stroke-dashoffset: 20;
-  }
-  to {
-    stroke-dashoffset: 0;
-  }
-}
 /* ======================
    DATA SOURCES
 ====================== */
@@ -222,21 +192,25 @@ body {
 /* ЛЕСЕНКА */
 .pipeline.ingestion {
   align-self: flex-start;
+  margin-left: 55px;
+  margin-top: 25px;
 }
 
 .pipeline.processing {
   align-self: flex-start;
-  margin-left: 125px;
+  margin-left: 180px;
 }
 
 .pipeline.aggregation {
   align-self: flex-start;
-  margin-left: 250px;
+  margin-left: 305px;
 }
 
 .pipeline.export {
   align-self: flex-start;
-  margin-left: 375px;
+  margin-left: 430px;
+  margin-bottom: 45px;
+  padding-right: 50px;
 }
 
 /* ======================
@@ -417,28 +391,6 @@ body {
   white-space: normal;
   text-align: center;
   line-height: 1.2;
-}
-.pipeline.ingestion {
-  align-self: flex-start;
-  margin-left: 55px;
-  margin-top: 25px;
-}
-
-.pipeline.processing {
-  align-self: flex-start;
-  margin-left: 180px;
-}
-
-.pipeline.aggregation {
-  align-self: flex-start;
-  margin-left: 305px;
-}
-
-.pipeline.export {
-  align-self: flex-start;
-  margin-left: 430px;
-  margin-bottom: 45px;
-  padding-right: 50px;
 }
 /* ======================
    MID BLOCKS
