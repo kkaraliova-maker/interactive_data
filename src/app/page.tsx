@@ -1,20 +1,45 @@
+'use client';
+
+import {
+  Popover,
+  PopoverContent,
+  PopoverTrigger,
+} from '@/components/ui/popover';
 import Image from 'next/image';
 
 export default function Home() {
   return (
     <div className="diagram">
       {/* Animated Arrow */}
-      <svg className="arrow-animated" width="260" height="40" viewBox="0 0 260 40">
+      <svg
+        className="arrow-animated"
+        width="240"
+        height="40"
+        viewBox="0 0 240 40"
+      >
         <defs>
-          <marker id="arrowhead" markerWidth="10" markerHeight="7" 
-          refX="0" refY="3.5" orient="auto">
+          <marker
+            id="arrowhead"
+            markerWidth="10"
+            markerHeight="7"
+            refX="0"
+            refY="3.5"
+            orient="auto"
+          >
             <polygon points="0 0, 10 3.5, 0 7" />
           </marker>
         </defs>
-        <line x1="10" y1="20" x2="240" y2="20" stroke="#000" strokeWidth="2" 
-        strokeDasharray="5,5" markerEnd="url(#arrowhead)" />
+        <line
+          x1="10"
+          y1="20"
+          x2="220"
+          y2="20"
+          stroke="#000"
+          strokeWidth="2"
+          strokeDasharray="5,5"
+          markerEnd="url(#arrowhead)"
+        />
       </svg>
-
       {/* DATA SOURCES */}
       <aside className="data-sources">
         <h3>Data Sources</h3>
@@ -179,32 +204,121 @@ export default function Home() {
               <div className="box s3">
                 <h4>S3</h4>
                 <div className="bucket bronze">
-                  <Image
-                    src="https://stage.aristeksystems.com/wp-content/uploads/2025/12/Frame-1171275904-7.png"
-                    width={50}
-                    height={50}
-                    alt="Bronze data bucket"
-                  />
+                  <div
+                    data-role="visual-anchor"
+                    className="relative w-10 h-10"
+                  >
+                    <Image
+                      src="https://stage.aristeksystems.com/wp-content/uploads/2025/12/Frame-1171275904-7.png"
+                      width={40}
+                      height={40}
+                      alt="Bronze data bucket"
+                    />
+                    <Popover>
+                      <PopoverTrigger asChild>
+                        <div
+                          data-role="interactive-layer"
+                          className="absolute top-0 right-0 w-4 h-4 bg-blue-500 rounded-full cursor-pointer flex items-center justify-center text-white text-xs"
+                        >
+                          !
+                        </div>
+                      </PopoverTrigger>
+                      <PopoverContent className="w-80">
+                        <div className="grid gap-4">
+                          <div className="space-y-2">
+                            <h4 className="font-medium leading-none">
+                              Bronze data
+                            </h4>
+                            <p className="text-sm text-muted-foreground">
+                              Raw ingestion - batch and streaming data stored in
+                              S3 with source metadata and timestamps, -
+                              ingestion via Glue jobs and optional Kafka / IoT
+                              streams.
+                            </p>
+                          </div>
+                        </div>
+                      </PopoverContent>
+                    </Popover>
+                  </div>
                   <span>Bronze data</span>
                 </div>
 
                 <div className="bucket silver">
-                  <Image
-                    src="https://stage.aristeksystems.com/wp-content/uploads/2025/12/Frame-1171275905-1.png"
-                    width={50}
-                    height={50}
-                    alt="Silver data bucket"
-                  />
+                  <div
+                    data-role="visual-anchor"
+                    className="relative w-10 h-10"
+                  >
+                    <Image
+                      src="https://stage.aristeksystems.com/wp-content/uploads/2025/12/Frame-1171275905-1.png"
+                      width={40}
+                      height={40}
+                      alt="Silver data bucket"
+                    />
+                    <Popover>
+                      <PopoverTrigger asChild>
+                        <div
+                          data-role="interactive-layer"
+                          className="absolute top-0 right-0 w-4 h-4 bg-blue-500 rounded-full cursor-pointer flex items-center justify-center text-white text-xs"
+                        >
+                          !
+                        </div>
+                      </PopoverTrigger>
+                      <PopoverContent className="w-80">
+                        <div className="grid gap-4">
+                          <div className="space-y-2">
+                            <h4 className="font-medium leading-none">
+                              Silver data
+                            </h4>
+                            <p className="text-sm text-muted-foreground">
+                              Cleaned and structured: - schema enforcement,
+                              deduplication, standardization, - structured
+                              datasets aligned with the domain model.
+                            </p>
+                          </div>
+                        </div>
+                      </PopoverContent>
+                    </Popover>
+                  </div>
                   <span>Silver data</span>
                 </div>
 
                 <div className="bucket gold">
-                  <Image
-                    src="https://stage.aristeksystems.com/wp-content/uploads/2025/12/Frame-1171275904-1.png"
-                    width={50}
-                    height={50}
-                    alt="Gold data bucket"
-                  />
+                  <div
+                    data-role="visual-anchor"
+                    className="relative w-10 h-10"
+                  >
+                    <Image
+                      src="https://stage.aristeksystems.com/wp-content/uploads/2025/12/Frame-1171275904-1.png"
+                      width={40}
+                      height={40}
+                      alt="Gold data bucket"
+                    />
+                    <Popover>
+                      <PopoverTrigger asChild>
+                        <div
+                          data-role="interactive-layer"
+                          className="absolute top-0 right-0 w-4 h-4 bg-blue-500 rounded-full cursor-pointer flex items-center justify-center text-white text-xs"
+                        >
+                          !
+                        </div>
+                      </PopoverTrigger>
+                      <PopoverContent className="w-80">
+                        <div className="grid gap-4">
+                          <div className="space-y-2">
+                            <h4 className="font-medium leading-none">
+                              Gold data
+                            </h4>
+                            <p className="text-sm text-muted-foreground">
+                              Aggregated and ML-ready: - business metrics,
+                              operational KPIs, and feature tables, - business
+                              logic applied (turnaround windows, SLA intervals,
+                              delay outcomes).
+                            </p>
+                          </div>
+                        </div>
+                      </PopoverContent>
+                    </Popover>
+                  </div>
                   <span>Gold data</span>
                 </div>
               </div>

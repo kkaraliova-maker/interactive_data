@@ -28,8 +28,8 @@ body {
 
 .arrow-animated {
   position: absolute;
-  top: 155px;
-  left: 170px; 
+  top: 145px;
+  left: 170px;
   z-index: 10;
   animation: draw-arrow 2s linear infinite;
 }
@@ -42,7 +42,6 @@ body {
     stroke-dashoffset: 0;
   }
 }
-
 
 /* ======================
    DATA SOURCES
@@ -168,12 +167,12 @@ body {
 
 /* pipeline — без серого фона */
 .pipeline {
-  background: transparent;        
+  background: transparent;
   border-radius: 12px;
   padding: 5px;
   display: flex;
-  flex-direction: column;      
-  align-items: flex-start;    
+  flex-direction: column;
+  align-items: flex-start;
   gap: 8px;
   font-size: 14px;
   width: 70%;
@@ -230,7 +229,7 @@ body {
 }
 
 .bucket {
-  background: transparent;          /* пункт 2 */
+  background: transparent; /* пункт 2 */
   border-radius: 16px;
   padding: 1px;
   display: flex;
@@ -253,7 +252,8 @@ body {
 
 .bucket.top-icon img {
   width: 20px;
-  height: 20px;}
+  height: 20px;
+}
 
 /* ======================
    ANALYTICS
@@ -264,11 +264,11 @@ body {
   gap: 40px;
   margin-left: 5%;
 }
-.athena{
-    width: 60%;
-    text-align: center;
-    margin: auto;
-    margin-bottom: 65%;
+.athena {
+  width: 60%;
+  text-align: center;
+  margin: auto;
+  margin-bottom: 65%;
 }
 .box-right {
   position: relative;
@@ -341,9 +341,9 @@ body {
 }
 
 .eks-sub.airflow {
-background: #D710101A;
-    width: 40%;
-    border: 1px solid #D71010;
+  background: #d710101a;
+  width: 40%;
+  border: 1px solid #d71010;
 }
 
 .eks-sub.metadata {
@@ -382,7 +382,7 @@ background: #D710101A;
 ====================== */
 
 .pipeline span {
-  max-width: 10px;        /* подбирается под макет */
+  max-width: 10px; /* подбирается под макет */
   white-space: normal;
   text-align: center;
   line-height: 1.2;
@@ -419,20 +419,20 @@ background: #D710101A;
   gap: 16px;
 }
 .quick-sight {
-    flex-direction: row;
-    align-items: center;
-    gap: 8px;
+  flex-direction: row;
+  align-items: center;
+  gap: 8px;
 }
 .eks-services img {
   width: 32px;
   height: 32px;
-  }
-  .data-sources h3 {
-    margin: 0;
-    position: absolute;
-    top: -2px;
-  }
+}
+.data-sources h3 {
+  margin: 0;
+  position: absolute;
+  top: -2px;
+}
 
-.bucket.bronze{
+.bucket.bronze {
   margin-top: 15px;
 }
