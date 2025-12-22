@@ -180,7 +180,7 @@ export default function Home() {
       <div className="arrow-label write-label" style={{top: '150px', left: '550px'}}>Write</div>
       
       {/* Read arrow */}
-      <svg className="arrow-read" width="265" height="155" viewBox="0 0 265 155" style={{top: '100px', left: '425px'}}>
+      <svg className="arrow-read" width="265" height="155" viewBox="0 0 265 155" style={{top: '170px', left: '515px'}}>
           <defs>
               <marker id="arrowhead-blue" markerWidth="10" markerHeight="7" refX="0" refY="3.5" orient="auto">
                   <polygon points="0 0, 10 3.5, 0 7" fill="#4B8BBE" />
