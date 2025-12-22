@@ -46,9 +46,22 @@ body {
   font-size: 12px;
   color: #000;
   text-align: center;
-  width: 60px;
-  background: #eef0f4;
 }
+
+.arrow-write, .arrow-read {
+  position: absolute;
+  z-index: 10;
+}
+
+.arrow-label.write-label, .arrow-label.read-label {
+  background: #eef0f4;
+  padding: 0 5px;
+}
+
+.arrow-read path {
+    animation: draw-arrow-blue 2s linear infinite;
+}
+
 
 @keyframes draw-arrow {
   from {
@@ -60,6 +73,15 @@ body {
 }
 
 @keyframes draw-arrow-red {
+  from {
+    stroke-dashoffset: 20;
+  }
+  to {
+    stroke-dashoffset: 0;
+  }
+}
+
+@keyframes draw-arrow-blue {
   from {
     stroke-dashoffset: 20;
   }
