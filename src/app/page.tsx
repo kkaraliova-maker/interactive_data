@@ -16,7 +16,7 @@ export default function Home() {
         width="100"
         height="40"
         viewBox="0 0 100 40"
-        style={{top: '125px', left: '235px'}}
+        style={{top: '125px', left: '190px'}}
       >
         <defs>
           <marker
@@ -33,7 +33,7 @@ export default function Home() {
         <line
           x1="10"
           y1="20"
-          x2="60"
+          x2="15"
           y2="20"
           stroke="#000"
           strokeWidth="2"
@@ -46,9 +46,9 @@ export default function Home() {
       <svg
         className="arrow-animated-red"
         width="20"
-        height="230"
-        viewBox="0 0 20 230"
-        style={{ top: '230px', left: '375px' }}
+        height="490"
+        viewBox="0 0 20 490"
+        style={{ top: '-45px', left: '390px' }}
       >
         <defs>
           <marker
@@ -74,7 +74,7 @@ export default function Home() {
         </defs>
         <line
           x1="10"
-          y1="220"
+          y1="350"
           x2="10"
           y2="10"
           stroke="red"
@@ -476,3 +476,5 @@ export default function Home() {
     </div>
   );
 }
+
+    
