@@ -29,7 +29,7 @@ body {
 .arrow-animated {
   position: absolute;
   top: 135px;
-  left: 170px;
+  left: 240px;
   z-index: 10;
   animation: draw-arrow 2s linear infinite;
 }
@@ -52,6 +52,8 @@ body {
   font-size: 12px;
   color: #333;
   text-align: center;
+  width: 50px;
+  line-height: 1.2;
 }
 
 @keyframes draw-arrow {
@@ -224,16 +226,17 @@ body {
 
 .pipeline.processing {
   align-self: flex-start;
-  margin-left: 60px;
+  margin-left: 125px;
 }
 
 .pipeline.aggregation {
   align-self: flex-start;
-  margin-left: 120px;
+  margin-left: 250px;
 }
 
 .pipeline.export {
-  align-self: flex-end;
+  align-self: flex-start;
+  margin-left: 375px;
 }
 
 /* ======================

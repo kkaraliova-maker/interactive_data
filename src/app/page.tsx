@@ -33,7 +33,7 @@ export default function Home() {
         <line
           x1="10"
           y1="20"
-          x2="130"
+          x2="105"
           y2="20"
           stroke="#000"
           strokeWidth="2"
@@ -74,7 +74,7 @@ export default function Home() {
         <line
           x1="375"
           y1="470"
-          x2="500"
+          x2="375"
           y2="690"
           stroke="red"
           strokeWidth="2"
@@ -87,7 +87,7 @@ export default function Home() {
         <line
           x1="500"
           y1="470"
-          x2="550"
+          x2="500"
           y2="690"
           stroke="red"
           strokeWidth="2"
@@ -100,7 +100,7 @@ export default function Home() {
         <line
           x1="625"
           y1="470"
-          x2="600"
+          x2="625"
           y2="690"
           stroke="red"
           strokeWidth="2"
@@ -113,7 +113,7 @@ export default function Home() {
         <line
           x1="750"
           y1="470"
-          x2="650"
+          x2="750"
           y2="690"
           stroke="red"
           strokeWidth="2"
@@ -123,10 +123,10 @@ export default function Home() {
           className="arrow-animated-red"
         />
       </svg>
-      <div className="red-arrow-label" style={{position: 'absolute', top: '560px', left: '420px', zIndex: 11}}>Trigger & wait</div>
-      <div className="red-arrow-label" style={{position: 'absolute', top: '560px', left: '510px', zIndex: 11}}>Trigger & wait</div>
-      <div className="red-arrow-label" style={{position: 'absolute', top: '560px', left: '600px', zIndex: 11}}>Trigger & wait</div>
-      <div className="red-arrow-label" style={{position: 'absolute', top: '560px', left: '690px', zIndex: 11}}>Trigger & wait</div>
+      <div className="red-arrow-label" style={{position: 'absolute', top: '560px', left: '330px', zIndex: 11}}>Trigger & wait</div>
+      <div className="red-arrow-label" style={{position: 'absolute', top: '560px', left: '455px', zIndex: 11}}>Trigger & wait</div>
+      <div className="red-arrow-label" style={{position: 'absolute', top: '560px', left: '580px', zIndex: 11}}>Trigger & wait</div>
+      <div className="red-arrow-label" style={{position: 'absolute', top: '560px', left: '705px', zIndex: 11}}>Trigger & wait</div>
 
       {/* DATA SOURCES */}
       <aside className="data-sources">
