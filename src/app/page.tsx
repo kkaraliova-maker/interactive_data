@@ -47,7 +47,7 @@ export default function Home() {
         className="arrow-animated-red"
         width="20"
         height="490"
-        viewBox="0 0 20 490"
+        viewBox="0 0 20 230"
         style={{ top: '235px', left: '390px' }}
       >
         <defs>
@@ -83,6 +83,84 @@ export default function Home() {
           markerStart="url(#arrowhead-red-up)"
           markerEnd="url(#arrowhead-red-down)"
         />
+      </svg>
+
+      <svg className="arrow-animated-red first" width="20" height="490" viewBox="0 0 20 230" style={{top: '110px', left: '515px'}}>
+        <defs>
+          <marker
+            id="arrowhead-red-up"
+            markerWidth="10"
+            markerHeight="7"
+            refX="10"
+            refY="3.5"
+            orient="auto"
+          >
+            <polygon points="10 0, 0 3.5, 10 7" fill="red" />
+          </marker>
+          <marker
+            id="arrowhead-red-down"
+            markerWidth="10"
+            markerHeight="7"
+            refX="0"
+            refY="3.5"
+            orient="auto"
+          >
+            <polygon points="0 0, 10 3.5, 0 7" fill="red" />
+          </marker>
+        </defs>
+        <line x1="10" y1="262" x2="10" y2="10" stroke="red" strokeWidth="2" strokeDasharray="5,5" markerStart="url(#arrowhead-red-up)" markerEnd="url(#arrowhead-red-down)"></line>
+      </svg>
+
+      <svg className="arrow-animated-red second" width="20" height="210" viewBox="0 0 20 230" style={{top: '425px', left: '640px'}}>
+        <defs>
+          <marker
+            id="arrowhead-red-up"
+            markerWidth="10"
+            markerHeight="7"
+            refX="10"
+            refY="3.5"
+            orient="auto"
+          >
+            <polygon points="10 0, 0 3.5, 10 7" fill="red" />
+          </marker>
+          <marker
+            id="arrowhead-red-down"
+            markerWidth="10"
+            markerHeight="7"
+            refX="0"
+            refY="3.5"
+            orient="auto"
+          >
+            <polygon points="0 0, 10 3.5, 0 7" fill="red" />
+          </marker>
+        </defs>
+        <line x1="10" y1="175" x2="10" y2="10" stroke="red" strokeWidth="2" strokeDasharray="5,5" markerStart="url(#arrowhead-red-up)" markerEnd="url(#arrowhead-red-down)"></line>
+      </svg>
+
+      <svg className="arrow-animated-red thirth" width="20" height="250" viewBox="0 0 20 230" style={{top: '500px', left: '765px'}}>
+        <defs>
+          <marker
+            id="arrowhead-red-up"
+            markerWidth="10"
+            markerHeight="7"
+            refX="10"
+            refY="3.5"
+            orient="auto"
+          >
+            <polygon points="10 0, 0 3.5, 10 7" fill="red" />
+          </marker>
+          <marker
+            id="arrowhead-red-down"
+            markerWidth="10"
+            markerHeight="7"
+            refX="0"
+            refY="3.5"
+            orient="auto"
+          >
+            <polygon points="0 0, 10 3.5, 0 7" fill="red" />
+          </marker>
+        </defs>
+        <line x1="10" y1="80" x2="10" y2="10" stroke="red" strokeWidth="2" strokeDasharray="5,5" markerStart="url(#arrowhead-red-up)" markerEnd="url(#arrowhead-red-down)"></line>
       </svg>
 
       {/* DATA SOURCES */}
