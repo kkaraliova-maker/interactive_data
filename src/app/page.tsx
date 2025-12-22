@@ -13,9 +13,9 @@ export default function Home() {
       {/* Animated Arrow */}
       <svg
         className="arrow-animated"
-        width="240"
+        width="195"
         height="40"
-        viewBox="0 0 240 40"
+        viewBox="0 0 195 40"
       >
         <defs>
           <marker
@@ -32,7 +32,7 @@ export default function Home() {
         <line
           x1="10"
           y1="20"
-          x2="220"
+          x2="175"
           y2="20"
           stroke="#000"
           strokeWidth="2"
