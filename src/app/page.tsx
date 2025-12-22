@@ -169,13 +169,13 @@ export default function Home() {
       <div className="arrow-label" style={{ top: '530px', left: '745px', width: '60px', background: '#eef0f4' }}>Trigger &amp; wait</div>
 
       {/* Write arrow */}
-      <svg className="arrow-write" width="280" height="20" viewBox="0 0 280 20" style={{top: '160px', left: '410px'}}>
+      <svg className="arrow-write" width="510" height="20" viewBox="0 0 510 20" style={{top: '150px', left: '425px'}}>
           <defs>
               <marker id="arrowhead-black" markerWidth="10" markerHeight="7" refX="10" refY="3.5" orient="auto">
                   <polygon points="10 0, 0 3.5, 10 7" fill="black" />
               </marker>
           </defs>
-          <line x1="0" y1="10" x2="270" y2="10" stroke="#000" strokeWidth="2" markerEnd="url(#arrowhead-black)"></line>
+          <line x1="0" y1="10" x2="450" y2="10" stroke="#000" strokeWidth="2" markerEnd="url(#arrowhead-black)"></line>
       </svg>
       <div className="arrow-label write-label" style={{top: '150px', left: '550px'}}>Write</div>
       
