@@ -141,7 +141,7 @@ export default function Home() {
       </svg>
       <div className="arrow-label" style={{ top: '485px', left: '620px', width: '60px', background: '#eef0f4' }}>Trigger &amp; wait</div>
 
-      <svg className="arrow-animated-red thirth" width="20" height="250" viewBox="0 0 20 230" style={{top: '500px', left: '765px'}}>
+      <svg className="arrow-animated-red thirth" width="20" height="250" viewBox="0 0 230" style={{top: '500px', left: '765px'}}>
         <defs>
           <marker
             id="arrowhead-red-up"
@@ -180,15 +180,15 @@ export default function Home() {
       <div className="arrow-label write-label" style={{top: '150px', left: '550px'}}>Write</div>
       
       {/* Read arrow */}
-      <svg className="arrow-read" width="130" height="130" viewBox="0 0 130 130" style={{top: '167px', left: '295px'}}>
+      <svg className="arrow-read" width="265" height="155" viewBox="0 0 265 155" style={{top: '100px', left: '425px'}}>
           <defs>
               <marker id="arrowhead-blue" markerWidth="10" markerHeight="7" refX="0" refY="3.5" orient="auto">
                   <polygon points="0 0, 10 3.5, 0 7" fill="#4B8BBE" />
               </marker>
           </defs>
-          <path d="M120 5 C 120 80, 50 80, 10 120" stroke="#4B8BBE" strokeWidth="2" fill="none" strokeDasharray="5,5" markerEnd="url(#arrowhead-blue)"></path>
+          <path d="M260 5 L 10 5 L 10 150" stroke="#4B8BBE" strokeWidth="2" fill="none" strokeDasharray="5,5" markerEnd="url(#arrowhead-blue)"></path>
       </svg>
-      <div className="arrow-label read-label" style={{top: '235px', left: '350px'}}>Read</div>
+      <div className="arrow-label read-label" style={{top: '170px', left: '435px'}}>Read</div>
 
       {/* DATA SOURCES */}
       <aside className="data-sources">
