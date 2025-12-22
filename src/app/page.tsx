@@ -4,14 +4,14 @@ export default function Home() {
   return (
     <div className="diagram">
       {/* Animated Arrow */}
-      <svg className="arrow-animated" width="280" height="40" viewBox="0 0 280 40">
+      <svg className="arrow-animated" width="260" height="40" viewBox="0 0 260 40">
         <defs>
           <marker id="arrowhead" markerWidth="10" markerHeight="7" 
           refX="0" refY="3.5" orient="auto">
             <polygon points="0 0, 10 3.5, 0 7" />
           </marker>
         </defs>
-        <line x1="10" y1="20" x2="260" y2="20" stroke="#000" strokeWidth="2" 
+        <line x1="10" y1="20" x2="240" y2="20" stroke="#000" strokeWidth="2" 
         strokeDasharray="5,5" markerEnd="url(#arrowhead)" />
       </svg>
 
