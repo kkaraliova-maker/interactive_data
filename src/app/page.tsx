@@ -180,13 +180,13 @@ export default function Home() {
       <div className="arrow-label write-label" style={{top: '150px', left: '550px'}}>Write</div>
       
       {/* Read arrow */}
-      <svg className="arrow-read" width="310" height="155" viewBox="0 0 310 155" style={{top: '170px', left: '410px'}}>
+      <svg className="arrow-read" width="620" height="320" viewBox="0 0 620 320" style={{top: '170px', left: '515px'}}>
           <defs>
               <marker id="arrowhead-blue" markerWidth="10" markerHeight="7" refX="0" refY="3.5" orient="auto">
                   <polygon points="0 0, 10 3.5, 0 7" fill="#4B8BBE" />
               </marker>
           </defs>
-          <path d="M305 5 L 10 5 L 10 150" stroke="#4B8BBE" strokeWidth="2" fill="none" strokeDasharray="5,5" markerEnd="url(#arrowhead-blue)"></path>
+          <path d="M305 5 L 20 5 L 20 45" stroke="#4B8BBE" strokeWidth="2" fill="none" strokeDasharray="5,5" markerEnd="url(#arrowhead-blue)"></path>
       </svg>
       <div className="arrow-label read-label" style={{top: '170px', left: '290px'}}>Read</div>
 
