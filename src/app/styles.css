@@ -28,8 +28,8 @@ body {
 
 .arrow-animated {
   position: absolute;
-  top: 135px;
-  left: 240px;
+  top: 125px;
+  left: 190px;
   z-index: 10;
   animation: draw-arrow 2s linear infinite;
 }
@@ -38,6 +38,15 @@ body {
   position: absolute;
   z-index: 10;
   animation: draw-arrow-red 2s linear infinite;
+}
+
+.arrow-label {
+  position: absolute;
+  z-index: 11;
+  font-size: 12px;
+  color: #000;
+  text-align: center;
+  width: 80px;
 }
 
 @keyframes draw-arrow {

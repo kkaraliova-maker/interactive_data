@@ -33,7 +33,7 @@ export default function Home() {
         <line
           x1="10"
           y1="20"
-          x2="15"
+          x2="55"
           y2="20"
           stroke="#000"
           strokeWidth="2"
@@ -84,6 +84,8 @@ export default function Home() {
           markerEnd="url(#arrowhead-red-down)"
         />
       </svg>
+      <div className="arrow-label" style={{ top: '430px', left: '360px' }}>Trigger &amp; wait</div>
+
 
       <svg className="arrow-animated-red first" width="20" height="490" viewBox="0 0 20 230" style={{top: '200px', left: '515px'}}>
         <defs>
@@ -110,6 +112,7 @@ export default function Home() {
         </defs>
         <line x1="10" y1="262" x2="10" y2="10" stroke="red" strokeWidth="2" strokeDasharray="5,5" markerStart="url(#arrowhead-red-up)" markerEnd="url(#arrowhead-red-down)"></line>
       </svg>
+      <div className="arrow-label" style={{ top: '430px', left: '485px' }}>Trigger &amp; wait</div>
 
       <svg className="arrow-animated-red second" width="20" height="210" viewBox="0 0 20 230" style={{top: '425px', left: '640px'}}>
         <defs>
@@ -136,6 +139,7 @@ export default function Home() {
         </defs>
         <line x1="10" y1="175" x2="10" y2="10" stroke="red" strokeWidth="2" strokeDasharray="5,5" markerStart="url(#arrowhead-red-up)" markerEnd="url(#arrowhead-red-down)"></line>
       </svg>
+      <div className="arrow-label" style={{ top: '565px', left: '610px' }}>Trigger &amp; wait</div>
 
       <svg className="arrow-animated-red thirth" width="20" height="250" viewBox="0 0 20 230" style={{top: '500px', left: '765px'}}>
         <defs>
@@ -162,6 +166,7 @@ export default function Home() {
         </defs>
         <line x1="10" y1="80" x2="10" y2="10" stroke="red" strokeWidth="2" strokeDasharray="5,5" markerStart="url(#arrowhead-red-up)" markerEnd="url(#arrowhead-red-down)"></line>
       </svg>
+      <div className="arrow-label" style={{ top: '550px', left: '735px' }}>Trigger &amp; wait</div>
 
       {/* DATA SOURCES */}
       <aside className="data-sources">
