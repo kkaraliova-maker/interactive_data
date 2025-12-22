@@ -205,6 +205,51 @@ export default function Home() {
 <svg className="arrow-animated schema-agg" width="355" height="40" viewBox="0 0 355 40" style={{top: '335px', left: '665px'}}><defs><marker id="arrowhead-yellow" markerWidth="10" markerHeight="7" refX="4" refY="4" orient="auto"><polygon points="0 0, 8 4, 0 8" fill="#F4B000"></polygon></marker></defs><line x1="10" y1="20" x2="205" y2="20" stroke="#FFAE00" strokeWidth="2" strokeDasharray="3,5" markerEnd="url(#arrowhead-yellow)"></line></svg>
 <div className="arrow-label read-label schema-agg" style={{top: '345px', left: '720px'}}>Read schema</div>
 
+<svg className="arrow-animated" width="300" height="45" viewBox="0 0 300 45" style={{
+    left: '920px',
+    top: '290px',
+}}>
+  <defs>
+    <marker id="arrowhead-black" markerWidth="6" markerHeight="6" refX="6" refY="3" orient="auto">
+      <polygon points="0 0, 6 3, 0 6" fill="#000"></polygon>
+    </marker>
+  </defs>
+  <path d="M10 45 H115 Q125 45 125 35 V25" fill="none" stroke="#000" strokeWidth="1" strokeDasharray="6 6" markerEnd="url(#arrowhead-black)"></path>
+</svg>
+<svg className="arrow-read" width="280" height="180" viewBox="0 0 280 180" style={{
+    left: '920px',
+    top: '325px',
+}}>
+  <defs>
+    <marker id="arrowhead-black" markerWidth="6" markerHeight="6" refX="6" refY="3" orient="auto">
+      <polygon points="0 0, 6 3, 0 6" fill="#000"></polygon>
+    </marker>
+  </defs>
+  <path d="M10 20 H130 Q140 20 140 30 V145" fill="none" stroke="#000" strokeWidth="1" markerEnd="url(#arrowhead-black)"></path>
+</svg>
+<svg className="arrow-read" width="280" height="180" viewBox="0 0 280 180" style={{
+    left: '920px',
+    top: '340px',
+}}>
+  <defs>
+    <marker id="arrowhead-black" markerWidth="6" markerHeight="6" refX="6" refY="3" orient="auto">
+      <polygon points="0 0, 6 3, 0 6" fill="#000"></polygon>
+    </marker>
+  </defs>
+  <path d="M10 20 H40 Q50 20 50 30 V130" fill="none" stroke="#000" strokeWidth="1" markerEnd="url(#arrowhead-black)"></path>
+</svg>
+<svg className="arrow-read" width="140" height="120" viewBox="0 0 140 120" style={{
+    left: '785px',
+    top: '420px',
+}}>
+  <defs>
+    <marker id="arrowhead-black" markerWidth="6" markerHeight="6" refX="6" refY="3" orient="auto">
+      <polygon points="0 0, 6 3, 0 6" fill="#000"></polygon>
+    </marker>
+  </defs>
+  <path d="M10 20 H90 Q100 20 100 30 V50" fill="none" stroke="#000" strokeWidth="1" markerEnd="url(#arrowhead-black)"></path>
+</svg>
+
       {/* DATA SOURCES */}
       <aside className="data-sources">
         <h3>Data Sources</h3>
@@ -596,5 +641,3 @@ export default function Home() {
     </div>
   );
 }
-
-    
