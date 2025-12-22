@@ -12,8 +12,8 @@ export default function Home() {
     <div className="diagram">
       {/* Animated Arrow */}
       <div className="arrow-label write-label" style={{top: '35px', left: '575px', width: '68px', fontSize: '10px'}}>Pull pipeline config</div>
-<svg className="arrow-read" width="150" height="250" viewBox="0 0 150 250" style={{top: '46px', left: '460px'}}><defs><marker id="arrowhead-red" markerWidth="10" markerHeight="7" refX="10" refY="3.5" orient="auto"><polygon points="0 0, 10 3.5, 0 7" fill="#D71010"></polygon></marker></defs><path d="M0 0 h90 v53" stroke="#D71010" strokeWidth="2" fill="none" strokeDasharray="5,5" markerEnd="url(#arrowhead-red)"></path></svg>
-<div className="arrow-label write-label" style={{top: '35px', left: '475px', width: '50px', fontSize: '10px'}}>Pull results</div><svg className="arrow-read" width="150" height="250" viewBox="0 0 150 250" style={{top: '43px', left: '540px'}}><defs><marker id="arrowhead-red" markerWidth="10" markerHeight="7" refX="0" refY="3.5" orient="auto"><polygon points="0 0, 10 3.5, 0 7" fill="#D71010"></polygon></marker></defs><path d="M120 5 L 20 5 L 20 55" stroke="#D71010" strokeWidth="2" fill="none" strokeDasharray="5,5" markerEnd="url(#arrowhead-red)"></path></svg>
+<svg className="arrow-read" width="150" height="250" viewBox="0 0 150 250" style={{top: '46px', left: '460px'}}><defs><marker id="arrowhead-red" markerWidth="10" markerHeight="7" refX="10" refY="3.5" orient="auto"><polygon points="0 0, 10 3.5, 0 7" fill="#D71010"></polygon></marker></defs><path d="M0 0 h90 v53" stroke="#D71010" strokeWidth="1" fill="none" strokeDasharray="5,5" markerEnd="url(#arrowhead-red)"></path></svg>
+<div className="arrow-label write-label" style={{top: '35px', left: '475px', width: '50px', fontSize: '10px'}}>Pull results</div><svg className="arrow-read" width="150" height="250" viewBox="0 0 150 250" style={{top: '43px', left: '540px'}}><defs><marker id="arrowhead-red" markerWidth="10" markerHeight="7" refX="0" refY="3.5" orient="auto"><polygon points="0 0, 10 3.5, 0 7" fill="#D71010"></polygon></marker></defs><path d="M120 5 L 20 5 L 20 55" stroke="#D71010" strokeWidth="1" fill="none" strokeDasharray="5,5" markerEnd="url(#arrowhead-red)"></path></svg>
       <svg
         className="arrow-animated"
         width="180"
@@ -81,7 +81,7 @@ export default function Home() {
           x2="10"
           y2="10"
           stroke="red"
-          strokeWidth="2"
+          strokeWidth="1.5"
           strokeDasharray="5,5"
           markerStart="url(#arrowhead-red-up)"
           markerEnd="url(#arrowhead-red-down)"
@@ -113,7 +113,7 @@ export default function Home() {
             <polygon points="0 0, 10 3.5, 0 7" fill="red" />
           </marker>
         </defs>
-        <line x1="10" y1="262" x2="10" y2="10" stroke="red" strokeWidth="2" strokeDasharray="5,5" markerStart="url(#arrowhead-red-up)" markerEnd="url(#arrowhead-red-down)"></line>
+        <line x1="10" y1="262" x2="10" y2="10" stroke="red" strokeWidth="1.5" strokeDasharray="5,5" markerStart="url(#arrowhead-red-up)" markerEnd="url(#arrowhead-red-down)"></line>
       </svg>
       <div className="arrow-label" style={{top: '430px', left: '485px', width: '60px', background: '#eef0f4'}}>Trigger & wait</div>
 
@@ -140,7 +140,7 @@ export default function Home() {
             <polygon points="0 0, 10 3.5, 0 7" fill="red" />
           </marker>
         </defs>
-        <line x1="10" y1="175" x2="10" y2="10" stroke="red" strokeWidth="2" strokeDasharray="5,5" markerStart="url(#arrowhead-red-up)" markerEnd="url(#arrowhead-red-down)"></line>
+        <line x1="10" y1="175" x2="10" y2="10" stroke="red" strokeWidth="1.5" strokeDasharray="5,5" markerStart="url(#arrowhead-red-up)" markerEnd="url(#arrowhead-red-down)"></line>
       </svg>
       <div className="arrow-label" style={{top: '485px', left: '620px', width: '60px', background: '#eef0f4'}}>Trigger & wait</div>
 
@@ -167,7 +167,7 @@ export default function Home() {
             <polygon points="0 0, 10 3.5, 0 7" fill="red" />
           </marker>
         </defs>
-        <line x1="10" y1="80" x2="10" y2="10" stroke="red" strokeWidth="2" strokeDasharray="5,5" markerStart="url(#arrowhead-red-up)" markerEnd="url(#arrowhead-red-down)"></line>
+        <line x1="10" y1="80" x2="10" y2="10" stroke="red" strokeWidth="1.5" strokeDasharray="5,5" markerStart="url(#arrowhead-red-up)" markerEnd="url(#arrowhead-red-down)"></line>
       </svg>
       <div className="arrow-label" style={{top: '530px', left: '745px', width: '60px', background: '#eef0f4'}}>Trigger & wait</div>
 
@@ -596,3 +596,5 @@ export default function Home() {
     </div>
   );
 }
+
+    
