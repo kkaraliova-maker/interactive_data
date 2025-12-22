@@ -188,7 +188,7 @@ export default function Home() {
           </defs>
           <path d="M120 5 C 120 80, 50 80, 10 120" stroke="#4B8BBE" strokeWidth="2" fill="none" strokeDasharray="5,5" markerEnd="url(#arrowhead-blue)"></path>
       </svg>
-      <div className="arrow-label read-label" style={{top: '170px', left: '550px'}}>Read</div>
+      <div className="arrow-label read-label" style={{top: '235px', left: '350px'}}>Read</div>
 
       {/* DATA SOURCES */}
       <aside className="data-sources">
