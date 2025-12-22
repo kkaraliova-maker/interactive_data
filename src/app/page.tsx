@@ -48,7 +48,7 @@ export default function Home() {
         width="20"
         height="490"
         viewBox="0 0 20 490"
-        style={{ top: '-45px', left: '390px' }}
+        style={{ top: '235px', left: '390px' }}
       >
         <defs>
           <marker
