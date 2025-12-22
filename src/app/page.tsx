@@ -48,7 +48,7 @@ export default function Home() {
         width="20"
         height="490"
         viewBox="0 0 20 230"
-        style={{ top: '235px', left: '390px' }}
+        style={{ top: '115px', left: '390px' }}
       >
         <defs>
           <marker
@@ -85,7 +85,7 @@ export default function Home() {
         />
       </svg>
 
-      <svg className="arrow-animated-red first" width="20" height="490" viewBox="0 0 20 230" style={{top: '110px', left: '515px'}}>
+      <svg className="arrow-animated-red first" width="20" height="490" viewBox="0 0 20 230" style={{top: '200px', left: '515px'}}>
         <defs>
           <marker
             id="arrowhead-red-up"
@@ -554,5 +554,3 @@ export default function Home() {
     </div>
   );
 }
-
-    
