@@ -13,10 +13,10 @@ export default function Home() {
       {/* Animated Arrow */}
       <svg
         className="arrow-animated"
-        width="150"
+        width="100"
         height="40"
-        viewBox="0 0 150 40"
-        style={{top: '135px'}}
+        viewBox="0 0 100 40"
+        style={{top: '125px', left: '235px'}}
       >
         <defs>
           <marker
@@ -33,12 +33,55 @@ export default function Home() {
         <line
           x1="10"
           y1="20"
-          x2="105"
+          x2="60"
           y2="20"
           stroke="#000"
           strokeWidth="2"
           strokeDasharray="5,5"
           markerEnd="url(#arrowhead)"
+        />
+      </svg>
+      
+      {/* Red Arrow from Ingestion to Airflow */}
+      <svg
+        className="arrow-animated-red"
+        width="20"
+        height="230"
+        viewBox="0 0 20 230"
+        style={{ top: '230px', left: '375px' }}
+      >
+        <defs>
+          <marker
+            id="arrowhead-red-up"
+            markerWidth="10"
+            markerHeight="7"
+            refX="10"
+            refY="3.5"
+            orient="auto"
+          >
+            <polygon points="10 0, 0 3.5, 10 7" fill="red" />
+          </marker>
+          <marker
+            id="arrowhead-red-down"
+            markerWidth="10"
+            markerHeight="7"
+            refX="0"
+            refY="3.5"
+            orient="auto"
+          >
+            <polygon points="0 0, 10 3.5, 0 7" fill="red" />
+          </marker>
+        </defs>
+        <line
+          x1="10"
+          y1="220"
+          x2="10"
+          y2="10"
+          stroke="red"
+          strokeWidth="2"
+          strokeDasharray="5,5"
+          markerStart="url(#arrowhead-red-up)"
+          markerEnd="url(#arrowhead-red-down)"
         />
       </svg>
 

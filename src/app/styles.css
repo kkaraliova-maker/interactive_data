@@ -34,7 +34,22 @@ body {
   animation: draw-arrow 2s linear infinite;
 }
 
+.arrow-animated-red {
+  position: absolute;
+  z-index: 10;
+  animation: draw-arrow-red 2s linear infinite;
+}
+
 @keyframes draw-arrow {
+  from {
+    stroke-dashoffset: 20;
+  }
+  to {
+    stroke-dashoffset: 0;
+  }
+}
+
+@keyframes draw-arrow-red {
   from {
     stroke-dashoffset: 20;
   }
