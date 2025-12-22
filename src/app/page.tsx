@@ -13,9 +13,10 @@ export default function Home() {
       {/* Animated Arrow */}
       <svg
         className="arrow-animated"
-        width="195"
+        width="150"
         height="40"
-        viewBox="0 0 195 40"
+        viewBox="0 0 150 40"
+        style={{top: '135px'}}
       >
         <defs>
           <marker
@@ -32,7 +33,7 @@ export default function Home() {
         <line
           x1="10"
           y1="20"
-          x2="175"
+          x2="130"
           y2="20"
           stroke="#000"
           strokeWidth="2"
@@ -40,6 +41,105 @@ export default function Home() {
           markerEnd="url(#arrowhead)"
         />
       </svg>
+      {/* Red Arrow 1 (to Ingestion) */}
+      <div className="red-arrow-container" style={{left: '370px'}}>
+        <svg
+          className="arrow-animated-red"
+          width="20"
+          height="160"
+          viewBox="0 0 20 160"
+        >
+          <defs>
+            <marker
+              id="arrowhead-red"
+              markerWidth="10"
+              markerHeight="7"
+              refX="3.5"
+              refY="7"
+              orient="auto"
+            >
+              <polygon points="3.5 0, 7 7, 0 7" fill="red" />
+            </marker>
+          </defs>
+          <line
+            x1="10"
+            y1="150"
+            x2="10"
+            y2="10"
+            stroke="red"
+            strokeWidth="2"
+            strokeDasharray="5,5"
+            markerEnd="url(#arrowhead-red)"
+          />
+        </svg>
+        <div className="red-arrow-label">Trigger & wait</div>
+      </div>
+
+      {/* Red Arrow 2 (to Processing) */}
+      <div className="red-arrow-container" style={{left: '495px'}}>
+        <svg
+          className="arrow-animated-red"
+          width="20"
+          height="160"
+          viewBox="0 0 20 160"
+        >
+          <line
+            x1="10"
+            y1="150"
+            x2="10"
+            y2="10"
+            stroke="red"
+            strokeWidth="2"
+            strokeDasharray="5,5"
+            markerEnd="url(#arrowhead-red)"
+          />
+        </svg>
+        <div className="red-arrow-label">Trigger & wait</div>
+      </div>
+
+      {/* Red Arrow 3 (to Aggregation) */}
+      <div className="red-arrow-container" style={{left: '620px'}}>
+        <svg
+          className="arrow-animated-red"
+          width="20"
+          height="160"
+          viewBox="0 0 20 160"
+        >
+          <line
+            x1="10"
+            y1="150"
+            x2="10"
+            y2="10"
+            stroke="red"
+            strokeWidth="2"
+            strokeDasharray="5,5"
+            markerEnd="url(#arrowhead-red)"
+          />
+        </svg>
+        <div className="red-arrow-label">Trigger & wait</div>
+      </div>
+
+      {/* Red Arrow 4 (to Export) */}
+      <div className="red-arrow-container" style={{left: '745px'}}>
+        <svg
+          className="arrow-animated-red"
+          width="20"
+          height="160"
+          viewBox="0 0 20 160"
+        >
+          <line
+            x1="10"
+            y1="150"
+            x2="10"
+            y2="10"
+            stroke="red"
+            strokeWidth="2"
+            strokeDasharray="5,5"
+            markerEnd="url(#arrowhead-red)"
+          />
+        </svg>
+        <div className="red-arrow-label">Trigger & wait</div>
+      </div>
       {/* DATA SOURCES */}
       <aside className="data-sources">
         <h3>Data Sources</h3>
