@@ -381,6 +381,7 @@ body {
   display: flex;
   gap: 24px;
   align-items: stretch;
+  justify-content: space-between;
 }
 
 .eks-sub {
@@ -390,6 +391,8 @@ body {
   display: flex;
   align-items: center;
   gap: 8px;
+  background: #ffffff;
+  margin-right: 35px;
 }
 
 .eks-sub.airflow {
@@ -408,11 +411,20 @@ body {
 
 .slack {
   grid-column: 1 / -1;
-  margin-top: 32px;
+  margin-top: 10px;
   display: flex;
   justify-content: center;
   gap: 8px;
   font-size: 14px;
+  align-items: center;
+  width: 160px;
+  border-width: 1px;
+  border-style: solid;
+  border-color: rgb(161, 161, 161);
+  border-radius: 16px;
+  padding: 5px 5px 5px 10px;
+  position: relative;
+  margin-left: 83%;
 }
 
 .slack img {
