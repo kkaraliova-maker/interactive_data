@@ -9,6 +9,7 @@ body {
 }
 
 .diagram {
+  position: relative;
   display: grid;
   grid-template-columns: 220px 1fr;
   gap: 24px;
@@ -20,6 +21,28 @@ body {
   width: max-content;
   margin: 0 auto;
 }
+
+/* ======================
+   ANIMATED ARROW
+====================== */
+
+.arrow-animated {
+  position: absolute;
+  top: 155px;
+  left: 170px; 
+  z-index: 10;
+  animation: draw-arrow 2s linear infinite;
+}
+
+@keyframes draw-arrow {
+  from {
+    stroke-dashoffset: 20;
+  }
+  to {
+    stroke-dashoffset: 0;
+  }
+}
+
 
 /* ======================
    DATA SOURCES
