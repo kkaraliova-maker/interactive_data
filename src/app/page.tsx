@@ -204,7 +204,6 @@ export default function Home() {
 <div className="arrow-label write-label-agg" style={{top: '330px', left: '750px'}}>Write</div>
 <svg className="arrow-animated schema-agg" width="355" height="40" viewBox="0 0 355 40" style={{top: '335px', left: '665px'}}><defs><marker id="arrowhead-yellow" markerWidth="10" markerHeight="7" refX="4" refY="4" orient="auto"><polygon points="0 0, 8 4, 0 8" fill="#F4B000"></polygon></marker></defs><line x1="10" y1="20" x2="205" y2="20" stroke="#FFAE00" strokeWidth="2" strokeDasharray="3,5" markerEnd="url(#arrowhead-yellow)"></line></svg>
 <div className="arrow-label read-label schema-agg" style={{top: '345px', left: '720px'}}>Read schema</div>
-
 <svg className="arrow-animated" width="125" height="60" viewBox="0 0 130 60" style={{left: '920px', top: '155px'}}><defs><marker id="arrowhead-up" markerWidth="6" markerHeight="6" refX="6" refY="3" orient="auto"><polygon points="6 0, 0 3, 6 6" fill="#000"></polygon></marker><marker id="arrowhead-down" markerWidth="6" markerHeight="6" refX="6" refY="3" orient="auto"><polygon points="0 0, 6 3, 0 6" fill="#000"></polygon></marker></defs><path d="M10 20 H115 Q125 20 125 25 V55" fill="none" stroke="#000" strokeWidth="1" strokeDasharray="6 6" markerStart="url(#arrowhead-up)" markerEnd="url(#arrowhead-down)"></path></svg>
 <svg className="arrow-animated" width="115" height="20" viewBox="0 90 20" style={{left: '920px',top: '245px'}}><defs><marker id="arrowhead-down" markerWidth="6" markerHeight="6" refX="6" refY="3" orient="auto"><polygon points="0 0, 6 3, 0 6" fill="#000"></polygon></marker><marker id="arrowhead-up" markerWidth="6" markerHeight="6" refX="6" refY="3" orient="auto"><polygon points="6 0, 0 3, 6 6" fill="#000"></polygon></marker></defs><line x1="15" y1="10" x2="90" y2="10" stroke="#000" strokeWidth="1" strokeDasharray="5,5" markerStart="url(#arrowhead-up)" markerEnd="url(#arrowhead-down)"></line></svg>
 <svg className="arrow-animated" width="300" height="45" viewBox="0 0 300 45" style={{left: '920px',top: '290px'}}><defs><marker id="arrowhead-black" markerWidth="6" markerHeight="6" refX="6" refY="3" orient="auto"><polygon points="0 0, 6 3, 0 6" fill="#000"></polygon></marker></defs><path d="M10 45 H115 Q125 45 125 35 V25" fill="none" stroke="#000" strokeWidth="1" strokeDasharray="6 6" markerEnd="url(#arrowhead-black)"></path></svg>
@@ -357,6 +356,18 @@ export default function Home() {
 
         {/* MAIN GRID */}
         <div className="main-grid">
+        <svg width="220" height="550" viewBox="0 0 220 550" style={{position:'absolute', left: '1115px', top: '235px'}}>
+  <defs>
+    <marker id="arrowhead-black-up" markerWidth="6" markerHeight="6" refX="6" refY="3" orient="auto" markerUnits="strokeWidth">
+      <polygon points="6 0, 0 3, 6 6" fill="#000"></polygon>
+    </marker>
+  <marker id="arrowhead-black-down" markerWidth="6" markerHeight="6" refX="6" refY="3" orient="auto" markerUnits="strokeWidth">
+      <polygon points="0 0, 6 3, 0 6" fill="#000"></polygon>
+    </marker></defs>
+  <path d="M10 20 H70 Q90 20 90 40 V390 Q90 410 60 410 H50" fill="none" stroke="#000" strokeWidth="1.5" markerStart="url(#arrowhead-black-up)" markerEnd="url(#arrowhead-black-down)"></path>
+</svg>
+<div className="arrow-label read-label schema-agg" style={{top: '430px', left: '1170px', width: '60px'}}>Metadata pull, DQ execution</div>
+
           {/* AWS GLUE */}
           <div className="box glue">
             <h4>AWS Glue</h4>
@@ -595,8 +606,8 @@ export default function Home() {
             />
             <span>AWS EKS</span>
           </div>
-          <svg className="arrow-write pro" width="280" height="20" viewBox="0 0 510 20" style={{top: '630px', left: '825px'}}><defs><marker id="arrowhead-black" markerWidth="10" markerHeight="7" refX="0" refY="3.5" orient="auto"><polygon points="0 0, 10 3.5, 0 7" fill="black"></polygon></marker></defs><line x1="0" y1="10" x2="450" y2="10" stroke="#000" strokeWidth="2" markerEnd="url(#arrowhead-black)"></line></svg>
-<div className="arrow-label read-label schema-agg" style={{top: '630px', left: '900px'}}>Data Quality results</div>
+          <svg className="arrow-write pro" width="230" height="20" viewBox="0 0 510 20" style={{top: '630px', left: '825px'}}><defs><marker id="arrowhead-black" markerWidth="10" markerHeight="7" refX="0" refY="3.5" orient="auto"><polygon points="0 0, 10 3.5, 0 7" fill="black"></polygon></marker></defs><line x1="0" y1="10" x2="450" y2="10" stroke="#000" strokeWidth="2" markerEnd="url(#arrowhead-black)"></line></svg>
+<div className="arrow-label read-label schema-agg" style={{top: '630px', left: '830px'}}>Data Quality results</div>
 
           <div className="eks-services">
             <div className="eks-sub airflow">
@@ -618,7 +629,7 @@ export default function Home() {
               />
               <span>Open Metadata</span>
             </div>
-            <svg className="arrow-write pro" width="20" height="160" viewBox="0 0 40 160" style={{top: '625px', left: '1150px'}}><defs><marker id="arrowhead-meta" markerWidth="10" markerHeight="7" refX="0" refY="3.5" orient="auto"><polygon points="0 0, 10 3.5, 0 7" fill="#952FE5"></polygon></marker></defs><line x1="10" y1="10" x2="10" y2="115" stroke="#952FE5" strokeWidth="3" markerEnd="url(#arrowhead-meta)"></line></svg>
+            <svg className="arrow-write pro" width="20" height="160" viewBox="0 0 40 160" style={{top: '625px', left: '1050px'}}><defs><marker id="arrowhead-meta" markerWidth="10" markerHeight="7" refX="0" refY="3.5" orient="auto"><polygon points="0 0, 10 3.5, 0 7" fill="#952FE5"></polygon></marker></defs><line x1="10" y1="10" x2="10" y2="115" stroke="#952FE5" strokeWidth="3" markerEnd="url(#arrowhead-meta)"></line></svg>
           </div>
         </div>
       </section>
@@ -628,7 +639,7 @@ export default function Home() {
       <polygon points="0 0, 6 3, 0 6" fill="#000"></polygon>
     </marker>
   </defs>
-  <path d="M 20 10  V80  Q 20 95 35 95 H555" fill="none" stroke="#000" strokeWidth="1" strokeDasharray="6 6" markerEnd="url(#arrowhead-black)"></path>
+  <path d="M 20 10  V80  Q 20 95 35 95 H470" fill="none" stroke="#000" strokeWidth="1" strokeDasharray="6 6" markerEnd="url(#arrowhead-black)"></path>
 </svg>
 <div className="arrow-label read-label schema-agg" style={{top: '745px', left: '720px', background: '#ffffff'}}>Notifications &amp; events</div>
 
