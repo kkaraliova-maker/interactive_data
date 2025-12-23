@@ -392,7 +392,7 @@ body {
   align-items: center;
   gap: 8px;
   background: #ffffff;
-  margin-right: 35px;
+  margin-right: 10%;
 }
 
 .eks-sub.airflow {
@@ -424,7 +424,7 @@ body {
   border-radius: 16px;
   padding: 5px 5px 5px 10px;
   position: relative;
-  margin-left: 83%;
+  margin-left: 78%;
 }
 
 .slack img {

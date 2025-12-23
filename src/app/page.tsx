@@ -595,7 +595,7 @@ export default function Home() {
             />
             <span>AWS EKS</span>
           </div>
-          <svg className="arrow-write pro" width="350" height="20" viewBox="0 0 510 20" style={{top: '630px', left: '825px'}}><defs><marker id="arrowhead-black" markerWidth="10" markerHeight="7" refX="0" refY="3.5" orient="auto"><polygon points="0 0, 10 3.5, 0 7" fill="black"></polygon></marker></defs><line x1="0" y1="10" x2="450" y2="10" stroke="#000" strokeWidth="2" markerEnd="url(#arrowhead-black)"></line></svg>
+          <svg className="arrow-write pro" width="280" height="20" viewBox="0 0 510 20" style={{top: '630px', left: '825px'}}><defs><marker id="arrowhead-black" markerWidth="10" markerHeight="7" refX="0" refY="3.5" orient="auto"><polygon points="0 0, 10 3.5, 0 7" fill="black"></polygon></marker></defs><line x1="0" y1="10" x2="450" y2="10" stroke="#000" strokeWidth="2" markerEnd="url(#arrowhead-black)"></line></svg>
 <div className="arrow-label read-label schema-agg" style={{top: '630px', left: '900px'}}>Data Quality results</div>
 
           <div className="eks-services">
@@ -618,6 +618,7 @@ export default function Home() {
               />
               <span>Open Metadata</span>
             </div>
+            <svg className="arrow-write pro" width="20" height="160" viewBox="0 0 40 160" style={{top: '625px', left: '1150px'}}><defs><marker id="arrowhead-meta" markerWidth="10" markerHeight="7" refX="0" refY="3.5" orient="auto"><polygon points="0 0, 10 3.5, 0 7" fill="#952FE5"></polygon></marker></defs><line x1="10" y1="10" x2="10" y2="115" stroke="#952FE5" strokeWidth="3" markerEnd="url(#arrowhead-meta)"></line></svg>
           </div>
         </div>
       </section>
@@ -627,7 +628,7 @@ export default function Home() {
       <polygon points="0 0, 6 3, 0 6" fill="#000"></polygon>
     </marker>
   </defs>
-  <path d="M 20 10  V80  Q 20 95 35 95 H620" fill="none" stroke="#000" strokeWidth="1" strokeDasharray="6 6" markerEnd="url(#arrowhead-black)"></path>
+  <path d="M 20 10  V80  Q 20 95 35 95 H555" fill="none" stroke="#000" strokeWidth="1" strokeDasharray="6 6" markerEnd="url(#arrowhead-black)"></path>
 </svg>
 <div className="arrow-label read-label schema-agg" style={{top: '745px', left: '720px', background: '#ffffff'}}>Notifications &amp; events</div>
 
