@@ -478,3 +478,7 @@ body {
 .bucket.bronze {
   margin-top: 15px;
 }
+
+.cursor-pointer {
+  z-index: 999;
+}
