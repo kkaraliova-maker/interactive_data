@@ -47,7 +47,7 @@ export default function Home() {
       
       {/* Red Arrow from Ingestion to Airflow */}
       <svg
-        className="arrow-animated-red"
+        className="arrow-animated-red pi-tregger"
         width="20"
         height="490"
         viewBox="0 0 20 230"
@@ -90,7 +90,7 @@ export default function Home() {
       <div className="arrow-label" style={{top: '430px', left: '360px', width: '60px', background: '#eef0f4'}}>Trigger & wait</div>
 
 
-      <svg className="arrow-animated-red first" width="20" height="490" viewBox="0 0 20 230" style={{top: '200px', left: '515px'}}>
+      <svg className="arrow-animated-red first pp-tregger" width="20" height="490" viewBox="0 0 20 230" style={{top: '200px', left: '515px'}}>
         <defs>
           <marker
             id="arrowhead-red-up"
@@ -117,7 +117,7 @@ export default function Home() {
       </svg>
       <div className="arrow-label" style={{top: '430px', left: '485px', width: '60px', background: '#eef0f4'}}>Trigger & wait</div>
 
-      <svg className="arrow-animated-red second" width="20" height="210" viewBox="0 0 20 230" style={{top: '425px', left: '640px'}}>
+      <svg className="arrow-animated-red second ap-tregger" width="20" height="210" viewBox="0 0 20 230" style={{top: '425px', left: '640px'}}>
         <defs>
           <marker
             id="arrowhead-red-up"
@@ -144,7 +144,7 @@ export default function Home() {
       </svg>
       <div className="arrow-label" style={{top: '485px', left: '620px', width: '60px', background: '#eef0f4'}}>Trigger & wait</div>
 
-      <svg className="arrow-animated-red thirth" width="20" height="250" viewBox="0 0 20 230" style={{top: '500px', left: '765px'}}>
+      <svg className="arrow-animated-red thirth ep-tregger" width="20" height="250" viewBox="0 0 20 230" style={{top: '500px', left: '765px'}}>
         <defs>
           <marker
             id="arrowhead-red-up"
@@ -198,7 +198,7 @@ export default function Home() {
 <svg className="arrow-animated schema-pro" width="335" height="40" viewBox="0 0 335 40" style={{top: '235px', left: '540px'}}><defs><marker id="arrowhead-yellow" markerWidth="10" markerHeight="7" refX="4" refY="4" orient="auto"><polygon points="0 0, 8 4, 0 8" fill="#F4B000"></polygon></marker></defs><line x1="10" y1="20" x2="325" y2="20" stroke="#FFAE00" strokeWidth="2" strokeDasharray="3,5" markerEnd="url(#arrowhead-yellow)"></line></svg>
 <div className="arrow-label read-label schema-pro" style={{top: '245px', left: '720px'}}>Read schema</div>
 
-<svg className="arrow-read" width="420" height="320" viewBox="0 0 420 320" style={{top: '265px', left: '625px'}}><defs><marker id="arrowhead-blue" markerWidth="10" markerHeight="7" refX="0" refY="3.5" orient="auto"><polygon points="0 0, 10 3.5, 0 7" fill="#4B8BBE"></polygon></marker></defs><path d="M250 5 L 20 5 L 20 45" stroke="#4B8BBE" strokeWidth="2" fill="none" strokeDasharray="5,5" markerEnd="url(#arrowhead-blue)"></path></svg>
+<svg className="arrow-read sd-ap" width="420" height="320" viewBox="0 0 420 320" style={{top: '265px', left: '625px'}}><defs><marker id="arrowhead-blue" markerWidth="10" markerHeight="7" refX="0" refY="3.5" orient="auto"><polygon points="0 0, 10 3.5, 0 7" fill="#4B8BBE"></polygon></marker></defs><path d="M250 5 L 20 5 L 20 45" stroke="#4B8BBE" strokeWidth="2" fill="none" strokeDasharray="5,5" markerEnd="url(#arrowhead-blue)"></path></svg>
 <div className="arrow-label read-label pro" style={{top: '260px', left: '700px'}}>Read</div>
 <svg className="arrow-write agg" width="350" height="20" viewBox="0 0 510 20" style={{top: '330px', left: '675px'}}><defs><marker id="arrowhead-black" markerWidth="10" markerHeight="7" refX="0" refY="3.5" orient="auto"><polygon points="0 0, 10 3.5, 0 7" fill="black"></polygon></marker></defs><line x1="0" y1="10" x2="275" y2="10" stroke="#000" strokeWidth="2" markerEnd="url(#arrowhead-black)"></line></svg>
 <div className="arrow-label write-label-agg" style={{top: '330px', left: '750px'}}>Write</div>
@@ -606,7 +606,7 @@ export default function Home() {
             />
             <span>AWS EKS</span>
           </div>
-          <svg className="arrow-write pro" width="230" height="20" viewBox="0 0 510 20" style={{top: '630px', left: '825px'}}><defs><marker id="arrowhead-black" markerWidth="10" markerHeight="7" refX="0" refY="3.5" orient="auto"><polygon points="0 0, 10 3.5, 0 7" fill="black"></polygon></marker></defs><line x1="0" y1="10" x2="450" y2="10" stroke="#000" strokeWidth="2" markerEnd="url(#arrowhead-black)"></line></svg>
+          <svg className="arrow-write pro aa-od" width="230" height="20" viewBox="0 0 510 20" style={{top: '630px', left: '790px'}}><defs><marker id="arrowhead-black" markerWidth="10" markerHeight="7" refX="0" refY="3.5" orient="auto"><polygon points="0 0, 10 3.5, 0 7" fill="black"></polygon></marker></defs><line x1="0" y1="10" x2="450" y2="10" stroke="#000" strokeWidth="2" markerEnd="url(#arrowhead-black)"></line></svg>
 <div className="arrow-label read-label schema-agg" style={{top: '630px', left: '830px'}}>Data Quality results</div>
 
           <div className="eks-services">
