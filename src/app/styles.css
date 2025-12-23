@@ -90,6 +90,30 @@ body {
   }
 }
 
+/* Arrow Animation */
+@keyframes fadeIn {
+  from { opacity: 0; }
+  to { opacity: 1; }
+}
+
+.animation-step-1,
+.animation-step-2,
+.animation-step-3,
+.animation-step-4,
+.animation-step-5,
+.animation-step-6 {
+  opacity: 0;
+  animation-fill-mode: forwards;
+}
+
+.animation-step-1 { animation: fadeIn 0.5s 0.5s forwards; }
+.animation-step-2 { animation: fadeIn 0.5s 1s forwards; }
+.animation-step-3 { animation: fadeIn 0.5s 1.5s forwards; }
+.animation-step-4 { animation: fadeIn 0.5s 2s forwards; }
+.animation-step-5 { animation: fadeIn 0.5s 2.5s forwards; }
+.animation-step-6 { animation: fadeIn 0.5s 3s forwards; }
+
+
 /* ======================
    DATA SOURCES
 ====================== */

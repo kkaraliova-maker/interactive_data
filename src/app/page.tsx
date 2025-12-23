@@ -15,7 +15,7 @@ export default function Home() {
 <svg className="arrow-read" width="150" height="250" viewBox="0 0 150 250" style={{top: '46px', left: '460px'}}><defs><marker id="arrowhead-red" markerWidth="10" markerHeight="7" refX="10" refY="3.5" orient="auto"><polygon points="0 0, 10 3.5, 0 7" fill="#D71010"></polygon></marker></defs><path d="M0 0 h90 v53" stroke="#D71010" strokeWidth="1" fill="none" strokeDasharray="5,5" markerEnd="url(#arrowhead-red)"></path></svg>
 <div className="arrow-label write-label" style={{top: '35px', left: '475px', width: '50px', fontSize: '10px'}}>Pull results</div><svg className="arrow-read" width="150" height="250" viewBox="0 0 150 250" style={{top: '43px', left: '540px'}}><defs><marker id="arrowhead-red" markerWidth="10" markerHeight="7" refX="0" refY="3.5" orient="auto"><polygon points="0 0, 10 3.5, 0 7" fill="#D71010"></polygon></marker></defs><path d="M120 5 L 20 5 L 20 55" stroke="#D71010" strokeWidth="1" fill="none" strokeDasharray="5,5" markerEnd="url(#arrowhead-red)"></path></svg>
       <svg
-        className="arrow-animated"
+        className="arrow-animated animation-step-1"
         width="180"
         height="40"
         viewBox="0 0 180 40"
@@ -47,7 +47,7 @@ export default function Home() {
       
       {/* Red Arrow from Ingestion to Airflow */}
       <svg
-        className="arrow-animated-red pi-tregger"
+        className="arrow-animated-red pi-tregger animation-step-1"
         width="20"
         height="490"
         viewBox="0 0 20 230"
@@ -87,10 +87,10 @@ export default function Home() {
           markerEnd="url(#arrowhead-red-down)"
         />
       </svg>
-      <div className="arrow-label" style={{top: '430px', left: '360px', width: '60px', background: '#eef0f4'}}>Trigger & wait</div>
+      <div className="arrow-label animation-step-1" style={{top: '430px', left: '360px', width: '60px', background: '#eef0f4'}}>Trigger & wait</div>
 
 
-      <svg className="arrow-animated-red first pp-tregger" width="20" height="490" viewBox="0 0 20 230" style={{top: '200px', left: '515px'}}>
+      <svg className="arrow-animated-red first pp-tregger animation-step-3" width="20" height="490" viewBox="0 0 20 230" style={{top: '200px', left: '515px'}}>
         <defs>
           <marker
             id="arrowhead-red-up"
@@ -115,9 +115,9 @@ export default function Home() {
         </defs>
         <line x1="10" y1="262" x2="10" y2="10" stroke="red" strokeWidth="1.5" strokeDasharray="5,5" markerStart="url(#arrowhead-red-up)" markerEnd="url(#arrowhead-red-down)"></line>
       </svg>
-      <div className="arrow-label" style={{top: '430px', left: '485px', width: '60px', background: '#eef0f4'}}>Trigger & wait</div>
+      <div className="arrow-label animation-step-3" style={{top: '430px', left: '485px', width: '60px', background: '#eef0f4'}}>Trigger & wait</div>
 
-      <svg className="arrow-animated-red second ap-tregger" width="20" height="210" viewBox="0 0 20 230" style={{top: '425px', left: '640px'}}>
+      <svg className="arrow-animated-red second ap-tregger animation-step-5" width="20" height="210" viewBox="0 0 20 230" style={{top: '425px', left: '640px'}}>
         <defs>
           <marker
             id="arrowhead-red-up"
@@ -142,9 +142,9 @@ export default function Home() {
         </defs>
         <line x1="10" y1="175" x2="10" y2="10" stroke="red" strokeWidth="1.5" strokeDasharray="5,5" markerStart="url(#arrowhead-red-up)" markerEnd="url(#arrowhead-red-down)"></line>
       </svg>
-      <div className="arrow-label" style={{top: '485px', left: '620px', width: '60px', background: '#eef0f4'}}>Trigger & wait</div>
+      <div className="arrow-label animation-step-5" style={{top: '485px', left: '620px', width: '60px', background: '#eef0f4'}}>Trigger & wait</div>
 
-      <svg className="arrow-animated-red thirth ep-tregger" width="20" height="250" viewBox="0 0 20 230" style={{top: '500px', left: '765px'}}>
+      <svg className="arrow-animated-red thirth ep-tregger animation-step-6" width="20" height="250" viewBox="0 0 20 230" style={{top: '500px', left: '765px'}}>
         <defs>
           <marker
             id="arrowhead-red-up"
@@ -169,10 +169,10 @@ export default function Home() {
         </defs>
         <line x1="10" y1="80" x2="10" y2="10" stroke="red" strokeWidth="1.5" strokeDasharray="5,5" markerStart="url(#arrowhead-red-up)" markerEnd="url(#arrowhead-red-down)"></line>
       </svg>
-      <div className="arrow-label" style={{top: '530px', left: '745px', width: '60px', background: '#eef0f4'}}>Trigger & wait</div>
+      <div className="arrow-label animation-step-6" style={{top: '530px', left: '745px', width: '60px', background: '#eef0f4'}}>Trigger & wait</div>
 
       {/* Write arrow */}
-      <svg className="arrow-write" width="490" height="20" viewBox="0 0 510 20" style={{top: '150px', left: '425px'}}>
+      <svg className="arrow-write animation-step-2" width="490" height="20" viewBox="0 0 510 20" style={{top: '150px', left: '425px'}}>
           <defs>
               <marker id="arrowhead-black" markerWidth="10" markerHeight="7" refX="0" refY="3.5" orient="auto">
                   <polygon points="0 0, 10 3.5, 0 7" fill="black"></polygon>
@@ -180,10 +180,10 @@ export default function Home() {
           </defs>
           <line x1="0" y1="10" x2="450" y2="10" stroke="#000" strokeWidth="2" markerEnd="url(#arrowhead-black)"></line>
       </svg>
-      <div className="arrow-label write-label" style={{top: '150px', left: '550px'}}>Write</div>
+      <div className="arrow-label write-label animation-step-2" style={{top: '150px', left: '550px'}}>Write</div>
       
       {/* Read arrow */}
-      <svg className="arrow-read" width="620" height="320" viewBox="0 0 620 320" style={{top: '170px', left: '505px'}}>
+      <svg className="arrow-read animation-step-3" width="620" height="320" viewBox="0 0 620 320" style={{top: '170px', left: '505px'}}>
           <defs>
               <marker id="arrowhead-blue" markerWidth="10" markerHeight="7" refX="0" refY="3.5" orient="auto">
                   <polygon points="0 0, 10 3.5, 0 7" fill="#4B8BBE" />
@@ -191,23 +191,23 @@ export default function Home() {
           </defs>
           <path d="M370 5 L 20 5 L 20 45" stroke="#4B8BBE" strokeWidth="2" fill="none" strokeDasharray="5,5" markerEnd="url(#arrowhead-blue)"></path>
       </svg>
-      <div className="arrow-label read-label" style={{top: '165px', left: '690px'}}>Read</div>
+      <div className="arrow-label read-label animation-step-3" style={{top: '165px', left: '690px'}}>Read</div>
 
-<svg className="arrow-write pro" width="350" height="20" viewBox="0 0 510 20" style={{top: '230px', left: '550px'}}><defs><marker id="arrowhead-black" markerWidth="10" markerHeight="7" refX="0" refY="3.5" orient="auto"><polygon points="0 0, 10 3.5, 0 7" fill="black"></polygon></marker></defs><line x1="0" y1="10" x2="450" y2="10" stroke="#000" strokeWidth="2" markerEnd="url(#arrowhead-black)"></line></svg>
-<div className="arrow-label write-label" style={{top: '230px', left: '650px'}}>Write</div>
-<svg className="arrow-animated schema-pro" width="335" height="40" viewBox="0 0 335 40" style={{top: '235px', left: '540px'}}><defs><marker id="arrowhead-yellow" markerWidth="10" markerHeight="7" refX="4" refY="4" orient="auto"><polygon points="0 0, 8 4, 0 8" fill="#F4B000"></polygon></marker></defs><line x1="10" y1="20" x2="325" y2="20" stroke="#FFAE00" strokeWidth="2" strokeDasharray="3,5" markerEnd="url(#arrowhead-yellow)"></line></svg>
-<div className="arrow-label read-label schema-pro" style={{top: '245px', left: '720px'}}>Read schema</div>
+<svg className="arrow-write pro animation-step-4" width="350" height="20" viewBox="0 0 510 20" style={{top: '230px', left: '550px'}}><defs><marker id="arrowhead-black" markerWidth="10" markerHeight="7" refX="0" refY="3.5" orient="auto"><polygon points="0 0, 10 3.5, 0 7" fill="black"></polygon></marker></defs><line x1="0" y1="10" x2="450" y2="10" stroke="#000" strokeWidth="2" markerEnd="url(#arrowhead-black)"></line></svg>
+<div className="arrow-label write-label animation-step-4" style={{top: '230px', left: '650px'}}>Write</div>
+<svg className="arrow-animated schema-pro animation-step-4" width="335" height="40" viewBox="0 0 335 40" style={{top: '235px', left: '540px'}}><defs><marker id="arrowhead-yellow" markerWidth="10" markerHeight="7" refX="4" refY="4" orient="auto"><polygon points="0 0, 8 4, 0 8" fill="#F4B000"></polygon></marker></defs><line x1="10" y1="20" x2="325" y2="20" stroke="#FFAE00" strokeWidth="2" strokeDasharray="3,5" markerEnd="url(#arrowhead-yellow)"></line></svg>
+<div className="arrow-label read-label schema-pro animation-step-4" style={{top: '245px', left: '720px'}}>Read schema</div>
 
-<svg className="arrow-read sd-ap" width="420" height="320" viewBox="0 0 420 320" style={{top: '265px', left: '625px'}}><defs><marker id="arrowhead-blue" markerWidth="10" markerHeight="7" refX="0" refY="3.5" orient="auto"><polygon points="0 0, 10 3.5, 0 7" fill="#4B8BBE"></polygon></marker></defs><path d="M250 5 L 20 5 L 20 45" stroke="#4B8BBE" strokeWidth="2" fill="none" strokeDasharray="5,5" markerEnd="url(#arrowhead-blue)"></path></svg>
-<div className="arrow-label read-label pro" style={{top: '260px', left: '700px'}}>Read</div>
-<svg className="arrow-write agg" width="350" height="20" viewBox="0 0 510 20" style={{top: '330px', left: '675px'}}><defs><marker id="arrowhead-black" markerWidth="10" markerHeight="7" refX="0" refY="3.5" orient="auto"><polygon points="0 0, 10 3.5, 0 7" fill="black"></polygon></marker></defs><line x1="0" y1="10" x2="275" y2="10" stroke="#000" strokeWidth="2" markerEnd="url(#arrowhead-black)"></line></svg>
-<div className="arrow-label write-label-agg" style={{top: '330px', left: '750px'}}>Write</div>
-<svg className="arrow-animated schema-agg" width="355" height="40" viewBox="0 0 355 40" style={{top: '335px', left: '665px'}}><defs><marker id="arrowhead-yellow" markerWidth="10" markerHeight="7" refX="4" refY="4" orient="auto"><polygon points="0 0, 8 4, 0 8" fill="#F4B000"></polygon></marker></defs><line x1="10" y1="20" x2="205" y2="20" stroke="#FFAE00" strokeWidth="2" strokeDasharray="3,5" markerEnd="url(#arrowhead-yellow)"></line></svg>
-<div className="arrow-label read-label schema-agg" style={{top: '345px', left: '720px'}}>Read schema</div>
-<svg className="arrow-animated" width="125" height="60" viewBox="0 0 130 60" style={{left: '920px', top: '155px'}}><defs><marker id="arrowhead-up" markerWidth="6" markerHeight="6" refX="6" refY="3" orient="auto"><polygon points="6 0, 0 3, 6 6" fill="#000"></polygon></marker><marker id="arrowhead-down" markerWidth="6" markerHeight="6" refX="6" refY="3" orient="auto"><polygon points="0 0, 6 3, 0 6" fill="#000"></polygon></marker></defs><path d="M10 20 H115 Q125 20 125 25 V55" fill="none" stroke="#000" strokeWidth="1" strokeDasharray="6 6" markerStart="url(#arrowhead-up)" markerEnd="url(#arrowhead-down)"></path></svg>
-<svg className="arrow-animated" width="115" height="20" viewBox="0 90 20" style={{left: '920px',top: '245px'}}><defs><marker id="arrowhead-down" markerWidth="6" markerHeight="6" refX="6" refY="3" orient="auto"><polygon points="0 0, 6 3, 0 6" fill="#000"></polygon></marker><marker id="arrowhead-up" markerWidth="6" markerHeight="6" refX="6" refY="3" orient="auto"><polygon points="6 0, 0 3, 6 6" fill="#000"></polygon></marker></defs><line x1="15" y1="10" x2="90" y2="10" stroke="#000" strokeWidth="1" strokeDasharray="5,5" markerStart="url(#arrowhead-up)" markerEnd="url(#arrowhead-down)"></line></svg>
-<svg className="arrow-animated" width="300" height="45" viewBox="0 0 300 45" style={{left: '920px',top: '290px'}}><defs><marker id="arrowhead-black" markerWidth="6" markerHeight="6" refX="6" refY="3" orient="auto"><polygon points="0 0, 6 3, 0 6" fill="#000"></polygon></marker></defs><path d="M10 45 H115 Q125 45 125 35 V25" fill="none" stroke="#000" strokeWidth="1" strokeDasharray="6 6" markerEnd="url(#arrowhead-black)"></path></svg>
-<svg className="arrow-read" width="280" height="180" viewBox="0 0 280 180" style={{
+<svg className="arrow-read sd-ap animation-step-5" width="420" height="320" viewBox="0 0 420 320" style={{top: '265px', left: '625px'}}><defs><marker id="arrowhead-blue" markerWidth="10" markerHeight="7" refX="0" refY="3.5" orient="auto"><polygon points="0 0, 10 3.5, 0 7" fill="#4B8BBE"></polygon></marker></defs><path d="M250 5 L 20 5 L 20 45" stroke="#4B8BBE" strokeWidth="2" fill="none" strokeDasharray="5,5" markerEnd="url(#arrowhead-blue)"></path></svg>
+<div className="arrow-label read-label pro animation-step-5" style={{top: '260px', left: '700px'}}>Read</div>
+<svg className="arrow-write agg animation-step-6" width="350" height="20" viewBox="0 0 510 20" style={{top: '330px', left: '675px'}}><defs><marker id="arrowhead-black" markerWidth="10" markerHeight="7" refX="0" refY="3.5" orient="auto"><polygon points="0 0, 10 3.5, 0 7" fill="black"></polygon></marker></defs><line x1="0" y1="10" x2="275" y2="10" stroke="#000" strokeWidth="2" markerEnd="url(#arrowhead-black)"></line></svg>
+<div className="arrow-label write-label-agg animation-step-6" style={{top: '330px', left: '750px'}}>Write</div>
+<svg className="arrow-animated schema-agg animation-step-6" width="355" height="40" viewBox="0 0 355 40" style={{top: '335px', left: '665px'}}><defs><marker id="arrowhead-yellow" markerWidth="10" markerHeight="7" refX="4" refY="4" orient="auto"><polygon points="0 0, 8 4, 0 8" fill="#F4B000"></polygon></marker></defs><line x1="10" y1="20" x2="205" y2="20" stroke="#FFAE00" strokeWidth="2" strokeDasharray="3,5" markerEnd="url(#arrowhead-yellow)"></line></svg>
+<div className="arrow-label read-label schema-agg animation-step-6" style={{top: '345px', left: '720px'}}>Read schema</div>
+<svg className="arrow-animated animation-step-6" width="125" height="60" viewBox="0 0 130 60" style={{left: '920px', top: '155px'}}><defs><marker id="arrowhead-up" markerWidth="6" markerHeight="6" refX="6" refY="3" orient="auto"><polygon points="6 0, 0 3, 6 6" fill="#000"></polygon></marker><marker id="arrowhead-down" markerWidth="6" markerHeight="6" refX="6" refY="3" orient="auto"><polygon points="0 0, 6 3, 0 6" fill="#000"></polygon></marker></defs><path d="M10 20 H115 Q125 20 125 25 V55" fill="none" stroke="#000" strokeWidth="1" strokeDasharray="6 6" markerStart="url(#arrowhead-up)" markerEnd="url(#arrowhead-down)"></path></svg>
+<svg className="arrow-animated animation-step-6" width="115" height="20" viewBox="0 90 20" style={{left: '920px',top: '245px'}}><defs><marker id="arrowhead-down" markerWidth="6" markerHeight="6" refX="6" refY="3" orient="auto"><polygon points="0 0, 6 3, 0 6" fill="#000"></polygon></marker><marker id="arrowhead-up" markerWidth="6" markerHeight="6" refX="6" refY="3" orient="auto"><polygon points="6 0, 0 3, 6 6" fill="#000"></polygon></marker></defs><line x1="15" y1="10" x2="90" y2="10" stroke="#000" strokeWidth="1" strokeDasharray="5,5" markerStart="url(#arrowhead-up)" markerEnd="url(#arrowhead-down)"></line></svg>
+<svg className="arrow-animated animation-step-6" width="300" height="45" viewBox="0 0 300 45" style={{left: '920px',top: '290px'}}><defs><marker id="arrowhead-black" markerWidth="6" markerHeight="6" refX="6" refY="3" orient="auto"><polygon points="0 0, 6 3, 0 6" fill="#000"></polygon></marker></defs><path d="M10 45 H115 Q125 45 125 35 V25" fill="none" stroke="#000" strokeWidth="1" strokeDasharray="6 6" marker-end="url(#arrowhead-black)"></path></svg>
+<svg className="arrow-read animation-step-6" width="280" height="180" viewBox="0 0 280 180" style={{
     left: '920px',
     top: '325px',
 }}>
@@ -218,7 +218,7 @@ export default function Home() {
   </defs>
   <path d="M10 20 H130 Q140 20 140 30 V145" fill="none" stroke="#000" strokeWidth="1" markerEnd="url(#arrowhead-black)"></path>
 </svg>
-<svg className="arrow-read" width="280" height="180" viewBox="0 0 280 180" style={{
+<svg className="arrow-read animation-step-6" width="280" height="180" viewBox="0 0 280 180" style={{
     left: '920px',
     top: '340px',
 }}>
@@ -229,7 +229,7 @@ export default function Home() {
   </defs>
   <path d="M10 20 H40 Q50 20 50 30 V130" fill="none" stroke="#000" strokeWidth="1" markerEnd="url(#arrowhead-black)"></path>
 </svg>
-<svg className="arrow-read" width="140" height="120" viewBox="0 0 140 120" style={{
+<svg className="arrow-read animation-step-6" width="140" height="120" viewBox="0 0 140 120" style={{
     left: '785px',
     top: '420px',
 }}>
