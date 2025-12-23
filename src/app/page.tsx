@@ -595,6 +595,8 @@ export default function Home() {
             />
             <span>AWS EKS</span>
           </div>
+          <svg className="arrow-write pro" width="350" height="20" viewBox="0 0 510 20" style={{top: '630px', left: '825px'}}><defs><marker id="arrowhead-black" markerWidth="10" markerHeight="7" refX="0" refY="3.5" orient="auto"><polygon points="0 0, 10 3.5, 0 7" fill="black"></polygon></marker></defs><line x1="0" y1="10" x2="450" y2="10" stroke="#000" strokeWidth="2" markerEnd="url(#arrowhead-black)"></line></svg>
+<div className="arrow-label read-label schema-agg" style={{top: '630px', left: '900px'}}>Data Quality results</div>
 
           <div className="eks-services">
             <div className="eks-sub airflow">
