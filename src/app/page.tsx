@@ -619,6 +619,15 @@ export default function Home() {
           </div>
         </div>
       </section>
+<svg className="arrow-animated bottom-ar" width="680" height="110" viewBox="0 0 680 110" style={{left: '520px', top: '660px', position: 'absolute'}}>
+  <defs>
+    <marker id="arrowhead-black" markerWidth="6" markerHeight="6" refX="8" refY="3" orient="auto">
+      <polygon points="0 0, 6 3, 0 6" fill="#000"></polygon>
+    </marker>
+  </defs>
+  <path d="M 20 10  V80  Q 20 95 35 95 H620" fill="none" stroke="#000" strokeWidth="1" strokeDasharray="6 6" markerEnd="url(#arrowhead-black)"></path>
+</svg>
+<div className="arrow-label read-label schema-agg" style={{top: '745px', left: '720px', background: '#ffffff'}}>Notifications &amp; events</div>
 
       {/* SLACK */}
       <footer className="slack">
