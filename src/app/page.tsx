@@ -1,3 +1,4 @@
+
 'use client';
 
 import {
@@ -206,7 +207,7 @@ export default function Home() {
 <div className="arrow-label read-label schema-agg animation-step-6" style={{top: '345px', left: '720px'}}>Read schema</div>
 <svg className="arrow-animated animation-step-6" width="125" height="60" viewBox="0 0 130 60" style={{left: '920px', top: '155px'}}><defs><marker id="arrowhead-up" markerWidth="6" markerHeight="6" refX="6" refY="3" orient="auto"><polygon points="6 0, 0 3, 6 6" fill="#000"></polygon></marker><marker id="arrowhead-down" markerWidth="6" markerHeight="6" refX="6" refY="3" orient="auto"><polygon points="0 0, 6 3, 0 6" fill="#000"></polygon></marker></defs><path d="M10 20 H115 Q125 20 125 25 V55" fill="none" stroke="#000" strokeWidth="1" strokeDasharray="6 6" markerStart="url(#arrowhead-up)" markerEnd="url(#arrowhead-down)"></path></svg>
 <svg className="arrow-animated animation-step-6" width="115" height="20" viewBox="0 90 20" style={{left: '920px',top: '245px'}}><defs><marker id="arrowhead-down" markerWidth="6" markerHeight="6" refX="6" refY="3" orient="auto"><polygon points="0 0, 6 3, 0 6" fill="#000"></polygon></marker><marker id="arrowhead-up" markerWidth="6" markerHeight="6" refX="6" refY="3" orient="auto"><polygon points="6 0, 0 3, 6 6" fill="#000"></polygon></marker></defs><line x1="15" y1="10" x2="90" y2="10" stroke="#000" strokeWidth="1" strokeDasharray="5,5" markerStart="url(#arrowhead-up)" markerEnd="url(#arrowhead-down)"></line></svg>
-<svg className="arrow-animated animation-step-6" width="300" height="45" viewBox="0 0 300 45" style={{left: '920px',top: '290px'}}><defs><marker id="arrowhead-black" markerWidth="6" markerHeight="6" refX="6" refY="3" orient="auto"><polygon points="0 0, 6 3, 0 6" fill="#000"></polygon></marker></defs><path d="M10 45 H115 Q125 45 125 35 V25" fill="none" stroke="#000" strokeWidth="1" strokeDasharray="6 6" marker-end="url(#arrowhead-black)"></path></svg>
+<svg className="arrow-animated animation-step-6" width="300" height="45" viewBox="0 0 300 45" style={{left: '920px',top: '290px'}}><defs><marker id="arrowhead-black" markerWidth="6" markerHeight="6" refX="6" refY="3" orient="auto"><polygon points="0 0, 6 3, 0 6" fill="#000"></polygon></marker></defs><path d="M10 45 H115 Q125 45 125 35 V25" fill="none" stroke="#000" strokeWidth="1" strokeDasharray="6 6" markerEnd="url(#arrowhead-black)"></path></svg>
 <svg className="arrow-read animation-step-6" width="280" height="180" viewBox="0 0 280 180" style={{
     left: '920px',
     top: '325px',
@@ -656,3 +657,5 @@ export default function Home() {
     </div>
   );
 }
+
+    
