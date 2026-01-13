@@ -177,14 +177,7 @@ export default function Home() {
       <div className="arrow-label write-label animation-step-2" style={{top: '143px', left: '550px'}}>Write</div>
       
       {/* Read arrow */}
-      <svg className="arrow-read animation-step-3" width="620" height="320" viewBox="0 0 620 320" style={{top: '170px', left: '505px'}}>
-          <defs>
-              <marker id="arrowhead-blue" markerWidth="10" markerHeight="7" refX="0" refY="3.5" orient="auto">
-                  <polygon points="0 0, 10 3.5, 0 7" fill="#4B8BBE" />
-              </marker>
-          </defs>
-          <path d="M370 5 L 20 5 L 20 45" stroke="#4B8BBE" strokeWidth="2" fill="none" strokeDasharray="5,5" markerEnd="url(#arrowhead-blue)"></path>
-      </svg>
+      <svg className="arrow-read animation-step-3" width="620" height="320" viewBox="0 0 620 320" style={{top: '179px', left: '505px'}}><defs><marker id="arrowhead-blue" markerWidth="10" markerHeight="7" refX="0" refY="3.5" orient="auto"><polygon points="0 0, 10 3.5, 0 7" fill="#4B8BBE"></polygon></marker></defs><path d="M370 5 L 20 5 L 20 40" stroke="#4B8BBE" strokeWidth="2" fill="none" strokeDasharray="5,5" markerEnd="url(#arrowhead-blue)"></path></svg>
       <div className="arrow-label read-label animation-step-3" style={{top: '165px', left: '690px'}}>Read</div>
 
 <svg className="arrow-write pro animation-step-4" width="350" height="20" viewBox="0 0 510 20" style={{top: '230px', left: '550px'}}><defs><marker id="arrowhead-black" markerWidth="10" markerHeight="7" refX="0" refY="3.5" orient="auto"><polygon points="0 0, 10 3.5, 0 7" fill="black"></polygon></marker></defs><line x1="0" y1="10" x2="450" y2="10" stroke="#000" strokeWidth="2" markerEnd="url(#arrowhead-black)"></line></svg>
@@ -651,3 +644,5 @@ export default function Home() {
     </div>
   );
 }
+
+    
