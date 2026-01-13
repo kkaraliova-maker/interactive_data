@@ -173,14 +173,7 @@ export default function Home() {
       <div className="arrow-label animation-step-6" style={{top: '530px', left: '745px', width: '60px', background: '#eef0f4'}}>Trigger & wait</div>
 
       {/* Write arrow */}
-      <svg className="arrow-write animation-step-2" width="490" height="20" viewBox="0 0 510 20" style={{top: '150px', left: '425px'}}>
-          <defs>
-              <marker id="arrowhead-black" markerWidth="10" markerHeight="7" refX="0" refY="3.5" orient="auto">
-                  <polygon points="0 0, 10 3.5, 0 7" fill="black"></polygon>
-              </marker>
-          </defs>
-          <line x1="0" y1="10" x2="450" y2="10" stroke="#000" strokeWidth="2" markerEnd="url(#arrowhead-black)"></line>
-      </svg>
+      <svg className="arrow-write animation-step-2" width="490" height="20" viewBox="0 0 510 20" style={{top: '143px', left: '425px'}}><defs><marker id="arrowhead-black" markerWidth="10" markerHeight="7" refX="0" refY="3.5" orient="auto"><polygon points="0 0, 10 3.5, 0 7" fill="black"></polygon></marker></defs><line x1="0" y1="10" x2="450" y2="10" stroke="#000" strokeWidth="2" markerEnd="url(#arrowhead-black)"></line></svg>
       <div className="arrow-label write-label animation-step-2" style={{top: '150px', left: '550px'}}>Write</div>
       
       {/* Read arrow */}
