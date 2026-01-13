@@ -196,7 +196,7 @@ export default function Home() {
 
 <svg className="arrow-write pro animation-step-4" width="350" height="20" viewBox="0 0 510 20" style={{top: '230px', left: '550px'}}><defs><marker id="arrowhead-black" markerWidth="10" markerHeight="7" refX="0" refY="3.5" orient="auto"><polygon points="0 0, 10 3.5, 0 7" fill="black"></polygon></marker></defs><line x1="0" y1="10" x2="450" y2="10" stroke="#000" strokeWidth="2" markerEnd="url(#arrowhead-black)"></line></svg>
 <div className="arrow-label write-label animation-step-4" style={{top: '230px', left: '650px'}}>Write</div>
-<svg className="arrow-animated schema-pro animation-step-4" width="335" height="40" viewBox="0 0 335 40" style={{top: '235px', left: '540px'}}><defs><marker id="arrowhead-yellow" markerWidth="10" markerHeight="7" refX="4" refY="4" orient="auto"><polygon points="0 0, 8 4, 0 8" fill="#F4B000"></polygon></marker></defs><line x1="10" y1="20" x2="325" y2="20" stroke="#FFAE00" strokeWidth="2" strokeDasharray="3,5" markerEnd="url(#arrowhead-yellow)"></line></svg>
+<svg className="arrow-animated schema-pro animation-step-4" width="335" height="40" viewBox="0 0 335 40" style={{top:'235px',left:'540px'}}><defs><marker id="arrowhead-yellow" markerWidth="10" markerHeight="6" refX="3" refY="3" orient="auto-start-reverse"><polygon points="0 0, 6 4, 0 6" fill="#F4B000"></polygon></marker></defs><line x1="10" y1="20" x2="323" y2="20" stroke="#FFAE00" strokeWidth="2" strokeDasharray="3,5" markerStart="url(#arrowhead-yellow)"></line></svg>
 <div className="arrow-label read-label schema-pro animation-step-4" style={{top: '245px', left: '720px'}}>Read schema</div>
 
 <svg className="arrow-read sd-ap animation-step-5" width="420" height="320" viewBox="0 0 420 320" style={{top: '265px', left: '625px'}}><defs><marker id="arrowhead-blue" markerWidth="10" markerHeight="7" refX="0" refY="3.5" orient="auto"><polygon points="0 0, 10 3.5, 0 7" fill="#4B8BBE"></polygon></marker></defs><path d="M250 5 L 20 5 L 20 45" stroke="#4B8BBE" strokeWidth="2" fill="none" strokeDasharray="5,5" markerEnd="url(#arrowhead-blue)"></path></svg>
@@ -658,6 +658,8 @@ export default function Home() {
     </div>
   );
 }
+
+    
 
     
 
