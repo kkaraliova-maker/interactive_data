@@ -26,18 +26,41 @@ body {
    ANIMATED ARROW
 ====================== */
 
+.arrow-animated,
+.arrow-animated-red,
+.arrow-write,
+.arrow-read,
+.arrow-label {
+  opacity: 0;
+  animation-fill-mode: forwards;
+}
+
+.arrow-animated path,
+.arrow-animated-red path,
+.arrow-write path,
+.arrow-read path,
+.arrow-animated line,
+.arrow-animated-red line,
+.arrow-write line,
+.arrow-read line {
+  animation: draw-arrow 2s linear infinite;
+}
+
+.animation-step-1 { animation: fadeIn 0.5s 1s forwards; }
+.animation-step-2 { animation: fadeIn 0.5s 2s forwards; }
+.animation-step-3 { animation: fadeIn 0.5s 3s forwards; }
+.animation-step-4 { animation: fadeIn 0.5s 4s forwards; }
+.animation-step-5 { animation: fadeIn 0.5s 5s forwards; }
+.animation-step-6 { animation: fadeIn 0.5s 6s forwards; }
+
 .arrow-animated {
   position: absolute;
-  top: 125px;
-  left: 190px;
   z-index: 10;
-  animation: draw-arrow 2s linear infinite;
 }
 
 .arrow-animated-red {
   position: absolute;
   z-index: 10;
-  animation: draw-arrow-red 2s linear infinite;
 }
 
 .arrow-label {
@@ -95,24 +118,6 @@ body {
   from { opacity: 0; }
   to { opacity: 1; }
 }
-
-.animation-step-1,
-.animation-step-2,
-.animation-step-3,
-.animation-step-4,
-.animation-step-5,
-.animation-step-6 {
-  opacity: 0;
-  animation-fill-mode: forwards;
-}
-
-.animation-step-1 { animation: fadeIn 0.5s 1s forwards; }
-.animation-step-2 { animation: fadeIn 0.5s 2s forwards; }
-.animation-step-3 { animation: fadeIn 0.5s 3s forwards; }
-.animation-step-4 { animation: fadeIn 0.5s 4s forwards; }
-.animation-step-5 { animation: fadeIn 0.5s 5s forwards; }
-.animation-step-6 { animation: fadeIn 0.5s 6s forwards; }
-
 
 /* ======================
    DATA SOURCES
