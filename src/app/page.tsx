@@ -648,7 +648,7 @@ export default function Home() {
       {/* SLACK */}
       <footer className="slack">
         <Image
-          src="https://stage.aristeksystems.com/wp-content/uploads/2025/12/Frame-1171275904-11.png"
+          src="https://stage.aristeksystems.com/wp-content/uploads/2025/12/Frame-1171275904-6.png"
           width={40}
           height={40}
           alt="Slack icon"
@@ -658,9 +658,3 @@ export default function Home() {
     </div>
   );
 }
-
-    
-
-    
-
-    
