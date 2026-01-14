@@ -175,7 +175,7 @@ export default function Home() {
       {/* Write arrow */}
       <svg className="arrow-write animation-step-2" width="490" height="20" viewBox="0 0 510 20" style={{top: '143px', left: '425px'}}><defs><marker id="arrowhead-black" markerWidth="10" markerHeight="7" refX="0" refY="3.5" orient="auto"><polygon points="0 0, 10 3.5, 0 7" fill="black"></polygon></marker></defs><line x1="0" y1="10" x2="450" y2="10" stroke="#000" strokeWidth={2} markerEnd="url(#arrowhead-black)"></line></svg>
       <div className="arrow-label write-label animation-step-2" style={{top: '143px', left: '550px'}}>Write</div>
-<svg className="arrow-animated schema-pro animation-step-4" width="460" height="40" viewBox="0 0 485 40" style={{top: '150px', left: '420px'}}><defs><marker id="arrowhead-yellow" markerWidth="10" markerHeight="6" refX="3" refY="3" orient="auto-start-reverse"><polygon points="0 0, 6 4, 0 6" fill="#F4B000"></polygon></marker></defs><line x1="10" y1="20" x2="485" y2="20" stroke="#FFAE00" strokeWidth={2} strokeDasharray="3,5" markerStart="url(#arrowhead-yellow)"></line></svg>
+<svg className="arrow-animated schema-pro animation-step-4" width="460" height="40" viewBox="0 0 485 40" style={{top: '150px', left: '420px'}}><defs><marker id="arrowhead-yellow" markerWidth="10" markerHeight="6" refX="3" refY="3" orient="auto-start-reverse"><polygon points="0 0, 6 4, 0 6" fill="#F4B000"></polygon></marker></defs><line x1="10" y1="20" x2="485" y2="20" stroke="#FFAE00" strokeWidth="2" strokeDasharray="3,5" markerStart="url(#arrowhead-yellow)"></line></svg>
 <div className="arrow-label read-label schema-pro animation-step-4" style={{top: '160px', left: '580px'}}>Read schema</div>
       
       {/* Read arrow */}
@@ -184,14 +184,14 @@ export default function Home() {
 
 <svg className="arrow-write pro animation-step-4" width="350" height="20" viewBox="0 0 510 20" style={{top: '230px', left: '550px'}}><defs><marker id="arrowhead-black" markerWidth="10" markerHeight="7" refX="0" refY="3.5" orient="auto"><polygon points="0 0, 10 3.5, 0 7" fill="black"></polygon></marker></defs><line x1="0" y1="10" x2="450" y2="10" stroke="#000" strokeWidth={2} markerEnd="url(#arrowhead-black)"></line></svg>
 <div className="arrow-label write-label animation-step-4" style={{top: '230px', left: '650px'}}>Write</div>
-<svg className="arrow-animated schema-pro animation-step-4" width="335" height="40" viewBox="0 0 335 40" style={{top: '235px', left: '540px'}}><defs><marker id="arrowhead-yellow" markerWidth="10" markerHeight="6" refX="3" refY="3" orient="auto-start-reverse"><polygon points="0 0, 6 4, 0 6" fill="#F4B000"></polygon></marker></defs><line x1="10" y1="20" x2="323" y2="20" stroke="#FFAE00" strokeWidth={2} strokeDasharray="3,5" markerStart="url(#arrowhead-yellow)"></line></svg>
+<svg className="arrow-animated schema-pro animation-step-4" width="335" height="40" viewBox="0 0 335 40" style={{top: '235px', left: '540px'}}><defs><marker id="arrowhead-yellow" markerWidth="10" markerHeight="6" refX="3" refY="3" orient="auto-start-reverse"><polygon points="0 0, 6 4, 0 6" fill="#F4B000"></polygon></marker></defs><line x1="10" y1="20" x2="323" y2="20" stroke="#FFAE00" strokeWidth="2" strokeDasharray="3,5" markerStart="url(#arrowhead-yellow)"></line></svg>
 <div className="arrow-label read-label schema-pro animation-step-4" style={{top: '245px', left: '720px'}}>Read schema</div>
 
 <svg className="arrow-read sd-ap animation-step-5" width="420" height="320" viewBox="0 0 420 320" style={{top: '265px', left: '625px'}}><defs><marker id="arrowhead-blue" markerWidth="10" markerHeight="7" refX="0" refY="3.5" orient="auto"><polygon points="0 0, 10 3.5, 0 7" fill="#4B8BBE"></polygon></marker></defs><path d="M250 5 L 20 5 L 20 45" stroke="#4B8BBE" strokeWidth={2} fill="none" strokeDasharray="5,5" markerEnd="url(#arrowhead-blue)"></path></svg>
 <div className="arrow-label read-label pro animation-step-5" style={{top: '260px', left: '700px'}}>Read</div>
 <svg className="arrow-write agg animation-step-6" width="350" height="20" viewBox="0 0 510 20" style={{top: '330px', left: '675px'}}><defs><marker id="arrowhead-black" markerWidth="10" markerHeight="7" refX="0" refY="3.5" orient="auto"><polygon points="0 0, 10 3.5, 0 7" fill="black"></polygon></marker></defs><line x1="0" y1="10" x2="275" y2="10" stroke="#000" strokeWidth={2} markerEnd="url(#arrowhead-black)"></line></svg>
 <div className="arrow-label write-label write-label-agg animation-step-6" style={{top: '330px', left: '750px'}}>Write</div>
-<svg className="arrow-animated schema-agg animation-step-6" width="355" height="40" viewBox="0 0 355 40" style={{top: '335px', left: '665px'}}><defs><marker id="arrowhead-yellow" markerWidth="10" markerHeight="6" refX="3" refY="3" orient="auto-start-reverse"><polygon points="0 0, 6 3, 0 6" fill="#F4B000"></polygon></marker></defs><line x1="10" y1="20" x2="205" y2="20" stroke="#FFAE00" strokeWidth={2} strokeDasharray="3,5" markerStart="url(#arrowhead-yellow)"></line></svg>
+<svg className="arrow-animated schema-agg animation-step-6" width="355" height="40" viewBox="0 0 355 40" style={{top: '335px', left: '665px'}}><defs><marker id="arrowhead-yellow" markerWidth="10" markerHeight="6" refX="3" refY="3" orient="auto-start-reverse"><polygon points="0 0, 6 3, 0 6" fill="#F4B000"></polygon></marker></defs><line x1="10" y1="20" x2="205" y2="20" stroke="#FFAE00" strokeWidth="2" strokeDasharray="3,5" markerStart="url(#arrowhead-yellow)"></line></svg>
 <div className="arrow-label read-label schema-agg animation-step-6" style={{top: '345px', left: '720px'}}>Read schema</div>
 <svg className="arrow-write agg animation-step-6" width="20" height="60" viewBox="0 0 20 30" style={{top: '157px', left: '1070px'}}><defs><marker id="arrowhead-black" markerWidth="10" markerHeight="7" refX="0" refY="3.5" orient="auto"><polygon points="0 0, 10 3.5, 0 7" fill="black"></polygon></marker></defs><line x1="10" y1="40" x2="10" y2="10" stroke="#000" strokeWidth="1.5" markerEnd="url(#arrowhead-black)"></line></svg>
 <svg className="arrow-animated animation-step-6" width="125" height="60" viewBox="0 0 130 60" style={{left: '920px', top: '155px'}}><defs><marker id="arrowhead-up" markerWidth="6" markerHeight="6" refX="6" refY="3" orient="auto"><polygon points="6 0, 0 3, 6 6" fill="#000"></polygon></marker><marker id="arrowhead-down" markerWidth="6" markerHeight="6" refX="6" refY="3" orient="auto"><polygon points="0 0, 6 3, 0 6" fill="#000"></polygon></marker></defs><path d="M10 20 H115 Q125 20 125 25 V55" fill="none" stroke="#000" strokeWidth="1" strokeDasharray="6 6" markerStart="url(#arrowhead-up)" markerEnd="url(#arrowhead-down)"></path></svg>
@@ -596,8 +596,8 @@ export default function Home() {
             />
             <span>AWS EKS</span>
           </div>
-          <svg className="arrow-write pro aa-od" width="230" height="20" viewBox="0 0 510 20" style={{top: '630px', left: '790px'}}><defs><marker id="arrowhead-black" markerWidth="10" markerHeight="7" refX="0" refY="3.5" orient="auto"><polygon points="0 0, 10 3.5, 0 7" fill="black"></polygon></marker></defs><line x1="0" y1="10" x2="450" y2="10" stroke="#000" strokeWidth={2} markerEnd="url(#arrowhead-black)"></line></svg>
-<div className="arrow-label read-label schema-agg" style={{top: '630px', left: '830px'}}>Data Quality results</div>
+          <svg className="arrow-write pro aa-od animation-step-1" width="230" height="20" viewBox="0 0 510 20" style={{top: '630px', left: '790px'}}><defs><marker id="arrowhead-black" markerWidth="10" markerHeight="7" refX="0" refY="3.5" orient="auto"><polygon points="0 0, 10 3.5, 0 7" fill="black"></polygon></marker></defs><line x1="0" y1="10" x2="450" y2="10" stroke="#000" strokeWidth="2" markerEnd="url(#arrowhead-black)"></line></svg>
+<div className="arrow-label read-label schema-agg animation-step-1" style={{top: '630px', left: '830px'}}>Data Quality results</div>
 
           <div className="eks-services">
             <div className="eks-sub airflow">
@@ -619,11 +619,11 @@ export default function Home() {
               />
               <span>Open Metadata</span>
             </div>
-            <svg className="arrow-write pro" width="20" height="160" viewBox="0 0 40 160" style={{top: '625px', left: '1050px'}}><defs><marker id="arrowhead-meta" markerWidth="10" markerHeight="7" refX="0" refY="3.5" orient="auto"><polygon points="0 0, 10 3.5, 0 7" fill="#952FE5"></polygon></marker></defs><line x1="10" y1="10" x2="10" y2="115" stroke="#952FE5" strokeWidth={3} markerEnd="url(#arrowhead-meta)"></line></svg>
+            <svg className="arrow-write pro animation-step-1" width="20" height="160" viewBox="0 0 40 160" style={{top: '625px', left: '1050px'}}><defs><marker id="arrowhead-meta" markerWidth="10" markerHeight="7" refX="0" refY="3.5" orient="auto"><polygon points="0 0, 10 3.5, 0 7" fill="#952FE5"></polygon></marker></defs><line x1="10" y1="10" x2="10" y2="115" stroke="#952FE5" strokeWidth="3" markerEnd="url(#arrowhead-meta)"></line></svg>
           </div>
         </div>
       </section>
-<svg className="arrow-animated bottom-ar" width="680" height="110" viewBox="0 0 680 110" style={{left: '520px', top: '660px', position: 'absolute'}}>
+<svg className="arrow-animated bottom-ar animation-step-1" width="680" height="110" viewBox="0 0 680 110" style={{left: '520px', top: '660px', position: 'absolute'}}>
   <defs>
     <marker id="arrowhead-black" markerWidth="6" markerHeight="6" refX="8" refY="3" orient="auto">
       <polygon points="0 0, 6 3, 0 6" fill="#000"></polygon>
@@ -631,7 +631,7 @@ export default function Home() {
   </defs>
   <path d="M 20 10  V80  Q 20 95 35 95 H470" fill="none" stroke="#000" strokeWidth="1" strokeDasharray="6 6" markerEnd="url(#arrowhead-black)"></path>
 </svg>
-<div className="arrow-label read-label schema-agg" style={{top: '745px', left: '720px', background: '#ffffff'}}>Notifications &amp; events</div>
+<div className="arrow-label read-label schema-agg animation-step-1" style={{top: '745px', left: '720px', background: '#ffffff'}}>Notifications &amp; events</div>
 
       {/* SLACK */}
       <footer className="slack">
@@ -646,10 +646,3 @@ export default function Home() {
     </div>
   );
 }
-
-    
-    
-
-    
-
-
