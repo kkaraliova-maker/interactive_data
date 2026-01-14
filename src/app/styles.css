@@ -8,6 +8,13 @@ body {
   background: #ffffff;
 }
 
+h3 {
+  background-color: #eef0f4;
+  padding: 5px 10px 0px 10px;
+  border-radius: 15px;
+  font-weight: 600;
+}
+
 .diagram {
   position: relative;
   display: grid;
@@ -46,12 +53,12 @@ body {
   animation: draw-arrow 2s linear infinite;
 }
 
-.animation-step-1 { animation: fadeIn 1s 1s forwards; }
-.animation-step-2 { animation: fadeIn 1s 2s forwards; }
-.animation-step-3 { animation: fadeIn 1s 3s forwards; }
-.animation-step-4 { animation: fadeIn 1s 4s forwards; }
-.animation-step-5 { animation: fadeIn 1s 5s forwards; }
-.animation-step-6 { animation: fadeIn 1s 6s forwards; }
+.animation-step-1 { animation: fadeIn 1s 2s forwards; }
+.animation-step-2 { animation: fadeIn 1s 4s forwards; }
+.animation-step-3 { animation: fadeIn 1s 6s forwards; }
+.animation-step-4 { animation: fadeIn 1s 8s forwards; }
+.animation-step-5 { animation: fadeIn 1s 10s forwards; }
+.animation-step-6 { animation: fadeIn 1s 12s forwards; }
 
 .arrow-animated {
   position: absolute;
