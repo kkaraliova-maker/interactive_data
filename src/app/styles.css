@@ -8,7 +8,7 @@ body {
   background: #ffffff;
 }
 
-h3 {
+h3, h4 {
   background-color: #eef0f4;
   padding: 5px 10px 0px 10px;
   border-radius: 15px;
