@@ -37,7 +37,7 @@ h3, h4 {
 .arrow-animated-red,
 .arrow-write,
 .arrow-read,
-.arrow-label {
+.arrow-label:not(.write-label) {
   opacity: 0;
   animation-fill-mode: forwards;
 }
